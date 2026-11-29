@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوره جامع طراحی رابط کاربری با فیگما</title>
+  <meta name="description" content="طراحی رابط کاربری به صورت مبتدی تا حرفه‌ای با مثال‌های به‌روز و کاربردی">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- نوار بالا -->
+<header class="topbar" id="topbar">
+  <nav class="topbar-inner">
+    <a class="brand" href="#hero">فیگما | دوره جامع UI</a>
+    <ul class="sections" id="sectionNav">
+      <li><a href="#hero" data-target="hero">معرفی</a></li>
+      <li><a href="#instructor" data-target="instructor">مدرس</a></li>
+      <li><a href="#projects" data-target="projects">نمونه پروژه‌ها</a></li>
+      <li><a href="#reviews" data-target="reviews">نظرات</a></li>
+      <li><a href="#pricing" data-target="pricing">خرید دوره</a></li>
+      <li><a href="#roadmap" data-target="roadmap">مسیر یادگیری</a></li>
+    </ul>
+    <div class="topbar-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="تغییر تم"></button>
+      <a class="btn btn-primary btn-sm" href="#pricing">ورود / ثبت نام</a>
+    </div>
+  </nav>
+  <div class="progress-bar" id="progressBar"></div>
+</header>
+
+<main>
+
+  <!-- هدر -->
+  <section id="hero" class="hero section">
+    <div class="container hero-grid">
+      <div class="hero-video card">
+        <video id="demoVideo" controls preload="metadata"
+          poster="https://www.daneshjooyar.com/wp-content/uploads/2025/10/Figma-Training-Course-q80.webp"
+          src="https://dl.daneshjooyar.com/mvie/Moodi_Hamed/Ui-Deisgn-with-Figma/Dashboard-Timelaps-25fps.mp4">
+          مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+        </video>
+      </div>
+      <div class="hero-text">
+        <span class="badge">دوره آنلاین فیگما</span>
+        <h1>دوره جامع طراحی رابط کاربری با فیگما</h1>
+        <p class="slogan">طراحی رابط کاربری به صورت مبتدی تا حرفه‌ای با مثال‌های به‌روز و کاربردی</p>
+        <ul class="hero-points">
+          <li>مناسب دانش‌آموزان، دانشجویان و هر کسی که برای سایت یا اپلیکیشن خود ظاهری حرفه‌ای می‌خواهد</li>
+          <li>پروژه‌های عملی و نمونه‌کارهایی که واقعاً در بازار استفاده می‌شوند</li>
+          <li>از ساخت کامپوننت و سیستم طراحی تا پروتوتایپ تعاملی</li>
+        </ul>
+        <div class="hero-cta">
+          <a href="#pricing" class="btn btn-primary">ثبت نام در دوره</a>
+          <a href="#projects" class="btn btn-ghost">مشاهده نمونه پروژه‌ها</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- درباره مدرس -->
+  <section id="instructor" class="section">
+    <div class="container">
+      <h2 class="section-title">درباره مدرس</h2>
+      <p class="section-sub">با مدرس دوره آشنا شوید</p>
+      <div class="instructor-grid">
+        <div class="instructor-photo">
+          <div class="orbit">
+            <img src="https://www.daneshjooyar.com/wp-content/uploads/2026/05/69feb91ad9f74.jpg" alt="حامد مودی، مدرس دوره" draggable="false">
+            <div class="orbit-ring" id="orbitRing"></div>
+          </div>
+        </div>
+        <div class="instructor-text card">
+          <h3>حامد مودی</h3>
+          <p class="role">طراح رابط کاربری و مدرس فیگما</p>
+          <p>حامد مودی طراح رابط کاربری است که با تمرکز بر پروژه‌های واقعی و روش‌های به‌روز طراحی، دوره‌های فیگما را برگزار می‌کند. هدف او این است که هر فراگیر، از مبتدی تا حرفه‌ای، بتواند طرح‌هایی منظم، زیبا و قابل استفاده بسازد.</p>
+          <p>آموزش‌ها بر اصول چیدمان، تایپوگرافی، سیستم رنگ و کار با کامپوننت‌ها تمرکز دارند و در کنار آن، نمونه‌کارهای متنوعی برای تمرین ارائه می‌شود.</p>
+          <p class="handle">شناسه همه شبکه‌ها: <strong>hamedmoody</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- نمونه پروژه ها -->
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h2 class="section-title">نمونه پروژه‌ها</h2>
+      <p class="section-sub">با کلیک و کشیدن موس یا لمس صفحه، پروژه‌ها را جابجا کنید</p>
+      <div class="carousel3d" id="projectCarousel">
+        <div class="carousel-track" id="projectTrack"></div>
+      </div>
+      <div class="dots" id="projectDots"></div>
+    </div>
+  </section>
+
+  <!-- نظرات کاربران -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <h2 class="section-title">نظرات دانشجویان</h2>
+      <p class="section-sub">تجربه کسانی که دوره را گذرانده‌اند</p>
+      <div class="carousel-flat" id="reviewCarousel">
+        <div class="carousel-track" id="reviewTrack"></div>
+      </div>
+      <div class="dots" id="reviewDots"></div>
+    </div>
+  </section>
+
+  <!-- قیمت و فروش -->
+  <section id="pricing" class="section alt">
+    <div class="container">
+      <h2 class="section-title">ثبت نام و خرید دوره</h2>
+      <p class="section-sub">همین حالا جایگاه خود را رزرو کنید</p>
+      <div class="pricing-grid">
+
+        <!-- سمت راست: روش‌های پرداخت -->
+        <div class="pay-box card">
+          <h3>روش پرداخت</h3>
+          <label class="pay-option active">
+            <input type="radio" name="pay" value="direct" checked>
+            <span><strong>پرداخت مستقیم</strong><small>پرداخت آنلاین و فوری از درگاه بانکی</small></span>
+          </label>
+          <label class="pay-option">
+            <input type="radio" name="pay" value="card">
+            <span><strong>کارت به کارت</strong><small>واریز به شماره کارت و ارسال رسید</small></span>
+          </label>
+          <label class="pay-option">
+            <input type="radio" name="pay" value="installment">
+            <span><strong>پرداخت اقساطی</strong><small>۴ قسط ماهانه؛ هر قسط ۵۲۰,۰۰۰ تومان</small></span>
+          </label>
+          <p class="pay-note" id="payNote">پرداخت یک‌جا با کمترین مبلغ و دسترسی فوری به دوره.</p>
+        </div>
+
+        <!-- سمت چپ: قیمت -->
+        <div class="price-box card">
+          <div class="discount-tag">۳۵٪ تخفیف ویژه</div>
+          <div class="price-row"><span>قیمت اصلی</span><del>۳,۲۰۰,۰۰۰ تومان</del></div>
+          <div class="price-row"><span>درصد تخفیف</span><strong>۳۵٪</strong></div>
+          <div class="price-row final"><span>قیمت نهایی</span><strong>۲,۰۸۰,۰۰۰ تومان</strong></div>
+          <button class="btn btn-primary btn-block" id="buyBtn">پرداخت و خرید دوره</button>
+          <p class="guarantee"><i class="fa-solid fa-shield-halved"></i> ضمانت بازگشت وجه تا ۷ روز پس از خرید</p>
+          <div class="countdown">
+            <p>پایان تخفیف ویژه تا:</p>
+            <div class="count-boxes" id="countdown">
+              <div><span id="cdH">۰۰</span><small>ساعت</small></div>
+              <div><span id="cdM">۰۰</span><small>دقیقه</small></div>
+              <div><span id="cdS">۰۰</span><small>ثانیه</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- سایر دوره های مدرس -->
+  <section id="courses" class="section">
+    <div class="container">
+      <h2 class="section-title">سایر دوره‌های مدرس</h2>
+      <p class="section-sub">دوره‌های بیشتر حامد مودی را ببینید</p>
+      <div class="courses-grid" id="coursesGrid"></div>
+    </div>
+  </section>
+
+  <!-- مهارت ها -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2 class="section-title">مهارت‌های مدرس</h2>
+      <p class="section-sub">میزان تسلط در هر حوزه</p>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- طبق برنامه پیش برو -->
+  <section id="roadmap" class="cycle-section">
+    <div class="cycle-sticky">
+      <div class="cycle-wrap">
+        <svg class="cycle-svg" viewBox="0 0 200 200" aria-hidden="true">
+          <circle class="cycle-track" cx="100" cy="100" r="90"></circle>
+          <circle class="cycle-fill" id="cycleFill" cx="100" cy="100" r="90"></circle>
+        </svg>
+        <div id="cycleNodes"></div>
+      </div>
+      <div class="story">
+        <h2 class="section-title story-title">طبق برنامه پیش برو</h2>
+        <p class="story-intro">یادگیری فیگما یک چرخه است که باید مرتب تکرار شود. هر بار که این چرخه را طی می‌کنید، مهارتتان یک قدم جلوتر می‌رود.</p>
+        <div class="story-wrap" id="storyWrap"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- فوتر -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>درباره سایت</h4>
+      <p>این صفحه برای معرفی دوره جامع طراحی رابط کاربری با فیگما و ثبت نام در آن ساخته شده است.</p>
+    </div>
+    <div>
+      <h4>شبکه‌های اجتماعی</h4>
+      <div class="social-row" id="footerSocial"></div>
+    </div>
+    <div>
+      <h4>عضویت در خبرنامه</h4>
+      <form class="newsletter" id="newsletter">
+        <input type="email" placeholder="ایمیل خود را وارد کنید" required>
+        <button class="btn btn-primary btn-sm" type="submit">عضویت</button>
+      </form>
+      <p class="news-msg" id="newsMsg"></p>
+    </div>
+    <div>
+      <h4>لینک‌های مهم</h4>
+      <ul class="footer-links">
+        <li><a href="#hero">صفحه اصلی</a></li>
+        <li><a href="#instructor">درباره مدرس</a></li>
+        <li><a href="#pricing">خرید دوره</a></li>
+        <li><a href="#roadmap">مسیر یادگیری</a></li>
+        <li><a href="#">قوانین و مقررات</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© ۱۴۰۵ تمامی حقوق محفوظ است.</p>
+</footer>
+
+<!-- تایید خرید -->
+<div class="modal" id="confirmModal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <i class="fa-solid fa-circle-question modal-icon"></i>
+    <h3>برای خرید مطمئنی؟</h3>
+    <p>با تأیید، به مرحله پرداخت منتقل می‌شوید.</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="confirmYes">بله، مطمئنم</button>
+      <button class="btn btn-ghost" id="confirmNo">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- انتخابگر رنگ اصلی -->
+<div class="color-picker" id="colorPicker">
+  <div class="cp-panel" id="cpPanel">
+    <input type="color" id="cpCustom" title="رنگ دلخواه" value="#ff7a1a">
+  </div>
+  <button class="cp-toggle" id="cpToggle" aria-label="انتخاب رنگ اصلی"><i class="fa-solid fa-palette"></i></button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

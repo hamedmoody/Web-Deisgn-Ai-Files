@@ -1,0 +1,194 @@
+<!doctype html>
+<!-- Flow Activation Dashboard | Version 2.0.0 | 2026-11-08 -->
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101113" />
+  <title>پیشخوان فعال‌سازی کاربران | فلو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Version 2.0.0: styles are maintained in style.css -->
+  <link rel="stylesheet" href="style.css?v=2.0.0" />
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 7.5 12 4l7 3.5v9L12 20l-7-3.5z"/><path d="m5 7.5 7 4 7-4M12 11.5V20"/><path d="m9 9.3 6-3"/></svg></div>
+        <div class="brand-name">فلو<span class="brand-sub">پلتفرم رشد و فعال‌سازی</span></div>
+      </div>
+      <div class="workspace">
+        <div class="workspace-avatar">FL</div>
+        <div class="workspace-info"><strong>فضای کاری فلو</strong><span>پلن حرفه‌ای</span></div>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" class="muted-icon"><path d="m8 10 4 4 4-4"/></svg>
+      </div>
+      <div class="section-label">منوی اصلی</div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-nav="پیشخوان"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="3" width="7" height="8" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="15" width="7" height="6" rx="1.5"/></svg>پیشخوان</button>
+        <button class="nav-item" data-nav="فعال‌سازی"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 19V5m0 14h16"/><path d="m7 15 4-4 3 2 5-7"/><path d="M16 6h3v3"/></svg>فعال‌سازی کاربران<span class="nav-count">۳</span></button>
+        <button class="nav-item" data-nav="مسیرهای ورود"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H13a3 3 0 0 1 3 3v6.5"/></svg>مسیرهای ورود</button>
+        <button class="nav-item" data-nav="چک‌لیست‌ها"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="m8 6 2 2 4-4M8 12l2 2 4-4M8 18l2 2 4-4"/><path d="M17 6h3M17 12h3M17 18h3"/></svg>چک‌لیست‌ها</button>
+        <button class="nav-item" data-nav="پیام‌ها"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 5h16v12H8l-4 3z"/><path d="M8 9h8M8 13h5"/></svg>پیام‌ها<span class="nav-count">۵</span></button>
+        <button class="nav-item" data-nav="کاربران"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.4-3.5 2.4-5.3 6-5.3s5.6 1.8 6 5.3M16 5.5a3 3 0 0 1 0 5.8M17 15c2.4.5 3.7 2.1 4 5"/></svg>کاربران</button>
+      </nav>
+      <div class="section-label" class="section-label management-label">مدیریت</div>
+      <nav class="nav-list">
+        <button class="nav-item" data-nav="گزارش‌ها"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 19V5M4 19h17"/><rect x="7" y="12" width="3" height="5" rx=".5"/><rect x="13" y="8" width="3" height="9" rx=".5"/><rect x="19" y="4" width="2" height="13" rx=".5"/></svg>گزارش‌ها</button>
+        <button class="nav-item" data-nav="یکپارچه‌سازی‌ها"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M9 7V4m6 16v-3M7 9H4m16 6h-3"/><circle cx="12" cy="12" r="4"/><path d="m9 9-3-3m9 9 3 3m0-12-3 3m-6 6-3 3"/></svg>یکپارچه‌سازی‌ها</button>
+        <button class="nav-item" data-nav="تنظیمات"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.2 1-1.3 2.2-1.5-.5a7.5 7.5 0 0 1-1.5.9l-.3 1.6h-2.6l-.3-1.6a7.5 7.5 0 0 1-1.5-.9l-1.5.5-1.3-2.2 1.2-1a7 7 0 0 1 0-1.8l-1.2-1 1.3-2.2 1.5.5a7.5 7.5 0 0 1 1.5-.9l.3-1.6h2.6l.3 1.6a7.5 7.5 0 0 1 1.5.9l1.5-.5 1.3 2.2-1.2 1a7 7 0 0 1 0 1.7Z"/></svg>تنظیمات</button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-bottom">
+        <div class="help-card"><strong>به راهنمایی نیاز دارید؟</strong><p>پاسخ پرسش‌هایتان را در مرکز راهنما پیدا کنید.</p><button id="helpBtn">مشاهده مرکز راهنما ←</button></div>
+        <div class="profile"><div class="profile-pic">ح</div><div class="profile-info"><strong>حامد مودى</strong><span>مدیر فضای کاری</span></div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="muted-icon"><path d="m8 10 4 4 4-4"/></svg></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="باز کردن منو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <div class="breadcrumb">فضای کاری <span class="breadcrumb-separator">/</span> <b>پیشخوان</b></div>
+        <div class="topbar-actions">
+          <div class="search" id="searchBox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="globalSearch" type="search" placeholder="جست‌وجو در منابع..." aria-label="جست‌وجو در منابع" /></div>
+          <button class="icon-btn" id="themeBtn" aria-label="تغییر تم" title="تغییر تم"><svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
+          <div class="notification-wrap" id="notificationWrap">
+            <button class="icon-btn notification-trigger" id="notificationBtn" aria-label="اعلان‌ها" title="اعلان‌ها" aria-controls="notificationPanel" aria-expanded="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+              <span class="notification-badge" id="notificationBadge">۴</span>
+            </button>
+            <section class="notification-panel" id="notificationPanel" role="dialog" aria-label="اعلان‌های اخیر" hidden>
+              <div class="notification-head">
+                <div><strong>اعلان‌ها</strong><span id="notificationSummary">۴ اعلان خوانده‌نشده</span></div>
+                <button type="button" id="markAllRead">خواندن همه</button>
+              </div>
+              <div class="notification-list" id="notificationList">
+                <button class="notification-item unread" type="button">
+                  <span class="notification-symbol blue">＋</span>
+                  <span class="notification-copy"><strong>کاربر جدید ثبت‌نام کرد</strong><span>سارا احمدی به فضای کاری شما پیوست.</span><small>۵ دقیقه پیش</small></span>
+                  <i class="unread-indicator"></i>
+                </button>
+                <button class="notification-item unread" type="button">
+                  <span class="notification-symbol green">↗</span>
+                  <span class="notification-copy"><strong>نرخ فعال‌سازی افزایش یافت</strong><span>نرخ فعال‌سازی نسبت به دوره قبل ۴٫۲٪ رشد داشته است.</span><small>۲۵ دقیقه پیش</small></span>
+                  <i class="unread-indicator"></i>
+                </button>
+                <button class="notification-item unread" type="button">
+                  <span class="notification-symbol orange">◈</span>
+                  <span class="notification-copy"><strong>یکپارچه‌سازی با گوگل انجام شد</strong><span>داده‌های منبع جذب با موفقیت به‌روزرسانی شدند.</span><small>۱ ساعت پیش</small></span>
+                  <i class="unread-indicator"></i>
+                </button>
+                <button class="notification-item unread" type="button">
+                  <span class="notification-symbol red">!</span>
+                  <span class="notification-copy"><strong>کاهش نرخ تبدیل شبکه‌های اجتماعی</strong><span>نرخ فعال‌سازی این کانال ۱٫۲٪ کاهش داشته است.</span><small>۳ ساعت پیش</small></span>
+                  <i class="unread-indicator"></i>
+                </button>
+              </div>
+              <div class="notification-footer"><span>نمایش اعلان‌های نمونه</span><button type="button" id="closeNotifications">بستن</button></div>
+            </section>
+          </div>
+          <div class="profile-pic" class="profile-pic topbar-profile-pic">ح</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="page-heading">
+          <div>
+            <div class="eyebrow">وضعیت سیستم پایدار است</div>
+            <h1>نمای کلی فعال‌سازی</h1>
+            <p>سلام حامد، این چیزی است که در فضای کاری شما در حال رخ دادن است.</p>
+          </div>
+          <div class="heading-actions">
+            <div class="select-wrap"><select id="periodSelect" aria-label="بازه زمانی"><option value="7">۷ روز اخیر</option><option value="30" selected>۳۰ روز اخیر</option><option value="90">۹۰ روز اخیر</option></select></div>
+            <button class="btn" id="exportBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3"/></svg>خروجی گرفتن</button>
+            <button class="btn btn-primary" id="createFlowBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>ایجاد مسیر جدید</button>
+          </div>
+        </section>
+
+        <section class="metric-grid" aria-label="شاخص‌های کلیدی">
+          <article class="card metric-card primary-metric">
+            <div class="metric-top"><span>نرخ فعال‌سازی</span><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5m0 14h16"/><path d="m7 15 4-4 3 2 5-7"/></svg></span></div>
+            <div class="metric-value" data-countup data-target="32.8" data-decimals="1" data-suffix="٪">۰٪</div>
+            <div class="metric-foot"><span class="trend">↑ ۴٫۲٪</span><span>نسبت به دوره قبل</span></div>
+            <svg class="mini-spark" viewBox="0 0 90 36"><polyline points="2,29 13,24 24,26 35,17 46,20 57,11 68,16 79,5 88,8"/></svg>
+          </article>
+          <article class="card metric-card">
+            <div class="metric-top"><span>کاربران فعال‌شده</span><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M9.5 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM20 8v6m-3-3h6"/></svg></span></div>
+            <div class="metric-value" data-countup data-target="1284" data-decimals="0" data-grouping="true">۰</div>
+            <div class="metric-foot"><span class="trend">↑ ۱۲٫۶٪</span><span>نسبت به دوره قبل</span></div>
+            <svg class="mini-spark" viewBox="0 0 90 36"><polyline points="2,28 13,25 24,27 35,16 46,22 57,13 68,17 79,6 88,8"/></svg>
+          </article>
+          <article class="card metric-card">
+            <div class="metric-top"><span>تأثیر بر درآمد</span><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 6.5c0-1.7-2.2-3-5-3s-5 1.3-5 3 2 2.7 5 3.2 5 1.5 5 3.3-2.2 3-5 3-5-1.3-5-3"/></svg></span></div>
+            <div class="metric-value" data-countup data-target="42680" data-decimals="0" data-grouping="true">۰</div>
+            <div class="metric-foot"><span class="trend">↑ ۸٫۱٪</span><span>میلیون تومان</span></div>
+            <svg class="mini-spark" viewBox="0 0 90 36"><polyline points="2,29 13,26 24,20 35,23 46,15 57,17 68,9 79,11 88,4"/></svg>
+          </article>
+          <article class="card metric-card">
+            <div class="metric-top"><span>ثبت‌نام‌های جدید</span><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5m0 14h16"/><path d="M8 15v-4m4 4V7m4 8V9m4 6V4"/></svg></span></div>
+            <div class="metric-value" data-countup data-target="3918" data-decimals="0" data-grouping="true">۰</div>
+            <div class="metric-foot"><span class="trend down">↓ ۲٫۳٪</span><span>نسبت به دوره قبل</span></div>
+            <svg class="mini-spark" viewBox="0 0 90 36"><polyline points="2,9 13,13 24,8 35,14 46,18 57,15 68,22 79,18 88,28"/></svg>
+          </article>
+        </section>
+
+        <section class="section-grid">
+          <article class="card panel">
+            <div class="panel-heading">
+              <div><h2 class="panel-title">روند فعال‌سازی کاربران</h2><p class="panel-subtitle">تعداد کاربرانی که به مرحله فعال‌سازی رسیده‌اند</p></div>
+              <select class="plain-select" aria-label="نمایش نمودار"><option>روزانه</option><option>هفتگی</option></select>
+            </div>
+            <div class="chart-summary"><strong id="chartTotal">۱٬۲۸۴</strong><span>↑ ۱۲٫۶٪ رشد</span></div>
+            <div class="pixel-chart" id="pixelChart" aria-label="نمودار روند فعال‌سازی"></div>
+            <div class="chart-labels"><span>۱ آبان</span><span>۷ آبان</span><span>۱۴ آبان</span><span>۲۱ آبان</span><span>۳۰ آبان</span></div>
+            <div class="chart-legend"><span><i class="legend-dot"></i>کاربران فعال‌شده</span><span><i class="legend-dot gray"></i>ظرفیت باقی‌مانده</span></div>
+          </article>
+          <article class="card funnel-card">
+            <div class="panel-heading"><div><h2 class="panel-title">قیف فعال‌سازی</h2><p class="panel-subtitle">وضعیت کاربران در مراحل ورود</p></div><span class="trend">۳۰ روز</span></div>
+            <div class="funnel-list">
+              <div class="funnel-row"><span class="funnel-name">ثبت‌نام کرده‌اند</span><span class="funnel-count">۳٬۹۱۸</span><div class="funnel-track"><div class="funnel-fill" class="funnel-fill w-100"></div></div><div class="funnel-meta"><span>۱۰۰٪ از کل</span><b>+ ۸٫۴٪</b></div></div>
+              <div class="funnel-row"><span class="funnel-name">راه‌اندازی را شروع کرده‌اند</span><span class="funnel-count">۲٬۷۶۰</span><div class="funnel-track"><div class="funnel-fill" class="funnel-fill w-70-4"></div></div><div class="funnel-meta"><span>۷۰٫۴٪ از ثبت‌نام‌ها</span><b>+ ۵٫۸٪</b></div></div>
+              <div class="funnel-row"><span class="funnel-name">اولین اقدام را انجام داده‌اند</span><span class="funnel-count">۱٬۲۸۴</span><div class="funnel-track"><div class="funnel-fill" class="funnel-fill w-32-8"></div></div><div class="funnel-meta"><span>۳۲٫۸٪ از ثبت‌نام‌ها</span><b>+ ۴٫۲٪</b></div></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="lower-grid">
+          <article class="card panel">
+            <div class="panel-heading"><div><h2 class="panel-title">عملکرد منابع جذب</h2><p class="panel-subtitle">میزان مشارکت هر کانال در فعال‌سازی کاربران</p></div><button class="plain-select" id="clearSearch">پاک کردن جست‌وجو</button></div>
+            <div class="table-wrap">
+              <table id="sourceTable">
+                <thead><tr><th>منبع جذب</th><th>کاربران</th><th>سهم از کل</th><th>نرخ فعال‌سازی</th><th>تغییرات</th></tr></thead>
+                <tbody>
+                  <tr><td><div class="source-cell"><span class="source-icon blue">ج</span>جست‌وجوی گوگل</div></td><td><strong>۱٬۴۲۰</strong></td><td><span class="tiny-bar"><i class="w-76"></i></span>۳۶٫۲٪</td><td><strong>۳۸٫۴٪</strong></td><td class="text-positive">↑ ۶٫۸٪</td></tr>
+                  <tr><td><div class="source-cell"><span class="source-icon green">م</span>معرفی دوستان</div></td><td><strong>۹۸۶</strong></td><td><span class="tiny-bar"><i class="w-53 bar-green"></i></span>۲۵٫۲٪</td><td><strong>۴۴٫۱٪</strong></td><td class="text-positive">↑ ۱۲٫۳٪</td></tr>
+                  <tr><td><div class="source-cell"><span class="source-icon orange">ش</span>شبکه‌های اجتماعی</div></td><td><strong>۸۷۵</strong></td><td><span class="tiny-bar"><i class="w-47 bar-orange"></i></span>۲۲٫۳٪</td><td><strong>۲۸٫۷٪</strong></td><td class="text-negative">↓ ۱٫۲٪</td></tr>
+                  <tr><td><div class="source-cell"><span class="source-icon">م</span>مستقیم و سایر</div></td><td><strong>۶۳۷</strong></td><td><span class="tiny-bar"><i class="w-34"></i></span>۱۶٫۳٪</td><td><strong>۲۱٫۵٪</strong></td><td class="text-positive">↑ ۲٫۹٪</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card ai-card">
+            <div class="ai-heading"><div class="ai-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 1.7 6.3L20 10l-6.3 1.7L12 18l-1.7-6.3L4 10l6.3-1.7L12 2Z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></svg></div><div><strong>دستیار هوشمند فلو</strong><span>همراه هوشمند رشد محصول شما</span></div><span class="ai-tag">آنلاین</span></div>
+            <h3>چطور می‌توانیم بهتر رشد کنیم؟</h3>
+            <p>داده‌های فعال‌سازی را بررسی کردم. می‌توانم برای بهبود نرخ تبدیل، یک مسیر تازه پیشنهاد بدهم یا چک‌لیست ورود کاربران را بهینه کنم.</p>
+            <div class="ai-actions">
+              <button class="ai-action" data-ai="پیشنهاد یک مسیر فعال‌سازی جدید"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5m0 14h16"/><path d="m7 15 4-4 3 2 5-7"/></svg>پیشنهاد مسیر فعال‌سازی جدید<span>←</span></button>
+              <button class="ai-action" data-ai="ساخت چک‌لیست ورود کاربران"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m5 12 4 4L19 6"/><path d="M20 12v7H4V5h11"/></svg>ساخت چک‌لیست ورود کاربران<span>←</span></button>
+              <button class="ai-action" data-ai="تحلیل نقاط ریزش کاربران"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16M4 12h10M4 19h6"/><circle cx="18" cy="16" r="3"/><path d="m20.2 18.2 1.8 1.8"/></svg>تحلیل نقاط ریزش کاربران<span>←</span></button>
+            </div>
+            <div class="ai-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>پیشنهادها بر اساس داده‌های نمونه این پیشخوان تولید شده‌اند.</div>
+          </article>
+        </section>
+        <footer class="footer-note"><span>فلو · پنل تحلیل و فعال‌سازی</span><span>آخرین به‌روزرسانی: امروز، ساعت ۱۰:۴۵</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Version 2.0.0: interactions are maintained in app.js -->
+  <script src="app.js?v=2.0.0" defer></script>
+</body>
+</html>

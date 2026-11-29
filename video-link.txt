@@ -1,0 +1,38 @@
+[demo]
+https://dl.daneshjooyar.com/mvie/Moodi_Hamed/Ui-Deisgn-with-Figma/Dashboard-Timelaps-25fps.mp4
+
+[poster]
+https://www.daneshjooyar.com/wp-content/uploads/2025/10/Figma-Training-Course-q80.webp
+
+[Teacher]
+https://www.daneshjooyar.com/wp-content/uploads/2026/05/69feb91ad9f74.jpg
+
+[projects]
+https://www.daneshjooyar.com/wp-content/uploads/2026/10/Social-Media-Dark.png
+https://www.daneshjooyar.com/wp-content/uploads/2026/08/landing-page-dark-violet-thumbnail.png
+https://www.daneshjooyar.com/wp-content/uploads/2025/10/landing-page-light-orange-thumbnail.png
+https://www.daneshjooyar.com/wp-content/uploads/2026/10/Social-Media-Light.png
+https://www.daneshjooyar.com/wp-content/uploads/2025/10/Wheather-App-Figma-Course.png
+https://www.daneshjooyar.com/wp-content/uploads/2025/10/Dashboard-Mockup.png
+https://www.daneshjooyar.com/wp-content/uploads/2021/04/Ios-App-Mockup.png
+
+[Skills]
+Php: 90%
+Html: 95%
+Css: 78%
+Js: 85%
+Figma: 80%
+Adobe Xd: 95%
+Ui/Ux: 70%
+MySQL: 69%
+Wordpress: 96%
+Laravel: 7%
+DevOps: 5%
+Git: 70%
+Ai: 15%
+
+[course images]
+https://www.daneshjooyar.com/wp-content/uploads/2024/03/Admini-min-1.png
+https://www.daneshjooyar.com/wp-content/uploads/2025/10/Computer-min-1.png
+https://www.daneshjooyar.com/wp-content/uploads/2024/08/Solidworks-min.png
+https://www.daneshjooyar.com/wp-content/uploads/2025/08/PHP-min.png

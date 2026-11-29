@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دوره جامع طراحی رابط کاربری با فیگما | حامد مودی</title>
+    <!-- Vazirmatn Font -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ripple Transition Overlay -->
+    <div id="theme-ripple" class="theme-ripple"></div>
+
+    <!-- Top Fixed Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="#hero" class="brand">
+                <span class="brand-icon"><i class="fa-brands fa-figma"></i></span>
+                <span class="brand-text">آکادمی UI/UX</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active" data-section="hero">معرفی دوره</a>
+                <a href="#instructor" class="nav-link" data-section="instructor">درباره مدرس</a>
+                <a href="#skills" class="nav-link" data-section="skills">مهارت‌ها</a>
+                <a href="#roadmap" class="nav-link" data-section="roadmap">مسیر یادگیری</a>
+                <a href="#projects" class="nav-link" data-section="projects">نمونه پروژه‌ها</a>
+                <a href="#testimonials" class="nav-link" data-section="testimonials">نظرات دانشجویان</a>
+                <a href="#pricing" class="nav-link" data-section="pricing">ثبت‌نام</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" title="تغییر تم روشن / تاریک" aria-label="تغییر تم">
+                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+                </button>
+                <button id="auth-btn" class="btn btn-primary btn-sm">
+                    <i class="fa-regular fa-user"></i>
+                    <span>ورود / ثبت‌نام</span>
+                </button>
+                <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="منو">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>به‌روزرسانی شده برای نسخه جدید Figma</span>
+                </div>
+                <h1 class="hero-title">دوره جامع طراحی رابط کاربری با فیگما</h1>
+                <p class="hero-slogan">طراحی رابط کاربری به صورت مبتدی تا حرفه ای با مثال های به روز و کاربردی</p>
+                <p class="hero-audience">
+                    مناسب برای <strong>دانش‌آموزان، دانشجویان</strong> و هر کسی که به دنبال طراحی ظاهر مدرن، استاندارد و کاربرپسند برای سایت و اپلیکیشن خودش است؛ بدون نیاز به پیش‌زمینه قبلی!
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#pricing" class="btn btn-primary btn-lg">
+                        <span>شروع یادگیری و ثبت‌نام</span>
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                    <a href="#projects" class="btn btn-outline btn-lg">
+                        <i class="fa-regular fa-images"></i>
+                        <span>مشاهده خروجی پروژه‌ها</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">+۲۵ ساعت</span>
+                        <span class="stat-label">آموزش پروژه‌محور</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">+۱,۴۵۰</span>
+                        <span class="stat-label">دانشجوی فعال</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">۴.۹ / ۵</span>
+                        <span class="stat-label">رضایت دانشجویان</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="video-card card-box">
+                    <div class="video-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="video-title-bar">پیش‌نمایش طراحی داشبورد در فیگما</span>
+                    </div>
+                    <div class="video-wrapper">
+                        <video controls preload="metadata" poster="https://www.daneshjooyar.com/wp-content/uploads/2025/10/Figma-Training-Course-q80.webp">
+                            <source src="https://dl.daneshjooyar.com/mvie/Moodi_Hamed/Ui-Deisgn-with-Figma/Dashboard-Timelaps-25fps.mp4" type="video/mp4">
+                            مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Instructor Section -->
+    <section id="instructor" class="section instructor-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">مدرس دوره</span>
+                <h2 class="section-title">با مدرس این مسیر آشنا شوید</h2>
+            </div>
+
+            <div class="instructor-wrapper card-box">
+                <!-- Right Side: Avatar + Orbiting Social Icons -->
+                <div class="instructor-visual">
+                    <div class="orbit-container">
+                        <div class="orbit-ring"></div>
+                        <div class="instructor-avatar">
+                            <img src="https://www.daneshjooyar.com/wp-content/uploads/2026/05/69feb91ad9f74.jpg" alt="حامد مودی - مدرس دوره فیگما">
+                        </div>
+                        <!-- 5 Social Icons placed on circular orbit -->
+                        <a href="https://github.com/hamedmoody" target="_blank" rel="noopener" class="orbit-icon pos-1" title="گیت‌هاب: hamedmoody" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/hamedmoody" target="_blank" rel="noopener" class="orbit-icon pos-2" title="لینکدین: hamedmoody" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://instagram.com/hamedmoody" target="_blank" rel="noopener" class="orbit-icon pos-3" title="اینستاگرام: hamedmoody" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/hamedmoody" target="_blank" rel="noopener" class="orbit-icon pos-4" title="تلگرام: hamedmoody" aria-label="Telegram">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                        <a href="https://twitter.com/hamedmoody" target="_blank" rel="noopener" class="orbit-icon pos-5" title="توییتر: hamedmoody" aria-label="Twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </div>
+                    <div class="social-id-badge">
+                        <i class="fa-solid fa-at"></i>
+                        <span>hamedmoody</span>
+                    </div>
+                </div>
+
+                <!-- Left Side: Bio -->
+                <div class="instructor-bio">
+                    <h3>حامد مودی</h3>
+                    <span class="instructor-role">طراح ارشد رابط و تجربه کاربری (UI/UX) و توسعه‌دهنده فرانت‌اند</span>
+                    <p>
+                        سلام! من حامد مودی هستم و بیش از ۸ سال است که به صورت تخصصی در حوزه طراحی رابط کاربری، دیزاین سیستم و توسعه وب فعالیت می‌کنم. هدف من در این دوره، انتقال تجربیات واقعی بازار کار به زبان ساده و کاملاً عملی است.
+                    </p>
+                    <p>
+                        بسیاری از دانشجویان تصور می‌کنند برای طراح شدن باید حتماً نقاشی بلد باشند یا تئوری‌های پیچیده بخوانند؛ اما در این دوره یاد می‌گیرید چطور با اصول مهندسی طراحی، Auto Layout، کامپوننت‌ها و قوانین تایپوگرافی و رنگ‌شناسی، رابط‌های کاربری چشم‌نواز و استاندارد خلق کنید که توسعه‌دهندگان عاشق پیاده‌سازی آن‌ها باشند.
+                    </p>
+                    <div class="instructor-highlights">
+                        <div class="highlight-chip"><i class="fa-solid fa-check-circle"></i> +۸ سال تجربه طراحی محصول</div>
+                        <div class="highlight-chip"><i class="fa-solid fa-check-circle"></i> منتور بیش از ۵۰۰۰ دانشجو</div>
+                        <div class="highlight-chip"><i class="fa-solid fa-check-circle"></i> طراح ده‌ها سیستم و اپلیکیشن تجاری</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">تخصص‌ها و توانمندی‌ها</span>
+                <h2 class="section-title">مهارت‌های تخصصی مدرس</h2>
+                <p class="section-desc">تلفیق هنر طراحی رابط کاربری با دانش فنی توسعه نرم‌افزار برای آموزش اصولی‌تر</p>
+            </div>
+
+            <div class="skills-grid" id="skills-grid">
+                <!-- Category 1: UI/UX & Visual Design -->
+                <div class="skill-category card-box">
+                    <div class="cat-header">
+                        <div class="cat-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                        <h3>طراحی رابط و تجربه کاربری</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percent="98">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-figma"></i> طراحی حرفه‌ای با Figma & Auto Layout</span>
+                                <span class="skill-percent">0%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="95">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-layer-group"></i> طراحی دیزاین سیستم (Design Systems)</span>
+                                <span class="skill-percent">0%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="92">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-compass-drafting"></i> وایرفریمینگ و پروتوتایپ تعاملی</span>
+                                <span class="skill-percent">0%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="90">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-palette"></i> تئوری رنگ، تایپوگرافی و سلسله‌مراتب بصری</span>
+                                <span class="skill-percent">0%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2: Frontend & Technical Implementation -->
+                <div class="skill-category card-box">
+                    <div class="cat-header">
+                        <div class="cat-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>پیاده‌سازی فنی و فرانت‌اند</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percent="96">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5 & CSS3 (Grid / Flexbox)</span>
+                                <span class="skill-percent">0%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="88">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript & تعاملات مدرن وب</span>
+                                <span class="skill-percent">0%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="94">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-mobile-screen"></i> طراحی واکنش‌گرا (Responsive & Adaptive)</span>
+                                <span class="skill-percent">0%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="91">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-handshake-angle"></i> تحویل استاندارد به برنامه‌نویس (Developer Handoff)</span>
+                                <span class="skill-percent">0%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Scrollytelling Learning Cycle Section ("طبق برنامه پیش برو") -->
+    <section id="roadmap" class="roadmap-scroll-wrapper">
+        <div class="roadmap-sticky-viewport">
+            <div class="container">
+                <div class="section-header compact-header">
+                    <span class="section-subtitle">متدولوژی آموزشی</span>
+                    <h2 class="section-title">طبق برنامه پیش برو</h2>
+                    <p class="section-desc">برای تسلط کامل بر فیگما، این چرخه یادگیری مستمر را در طول دوره تکرار می‌کنیم (اسکرول کنید)</p>
+                </div>
+
+                <div class="storytelling-grid">
+                    <!-- Left Side: Circular Cycle Diagram -->
+                    <div class="cycle-visual-col">
+                        <div class="cycle-wheel" id="cycle-wheel">
+                            <svg class="cycle-svg" viewBox="0 0 360 360">
+                                <!-- Background Circle -->
+                                <circle class="cycle-track" cx="180" cy="180" r="140"></circle>
+                                <!-- Animated Progress Circle -->
+                                <circle class="cycle-progress" id="cycle-progress-ring" cx="180" cy="180" r="140"></circle>
+                            </svg>
+
+                            <!-- Center Indicator -->
+                            <div class="cycle-center">
+                                <span class="cycle-step-badge" id="cycle-center-step">مرحله ۱ از ۵</span>
+                                <strong id="cycle-center-title">دیدن ویدئو</strong>
+                                <small>چرخه تکرارشونده مهارت</small>
+                            </div>
+
+                            <!-- 5 Cycle Nodes positioned around the circle -->
+                            <button class="cycle-node active" data-step="0" style="--angle: -90deg;">
+                                <i class="fa-solid fa-play"></i>
+                                <span>۱. دیدن ویدئو</span>
+                            </button>
+                            <button class="cycle-node" data-step="1" style="--angle: -18deg;">
+                                <i class="fa-solid fa-dumbbell"></i>
+                                <span>۲. انجام تمرین</span>
+                            </button>
+                            <button class="cycle-node" data-step="2" style="--angle: 54deg;">
+                                <i class="fa-solid fa-laptop-code"></i>
+                                <span>۳. انجام پروژه</span>
+                            </button>
+                            <button class="cycle-node" data-step="3" style="--angle: 126deg;">
+                                <i class="fa-solid fa-wrench"></i>
+                                <span>۴. رفع مشکل</span>
+                            </button>
+                            <button class="cycle-node" data-step="4" style="--angle: 198deg;">
+                                <i class="fa-solid fa-award"></i>
+                                <span>۵. ارزیابی</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Dynamic Story Explanations -->
+                    <div class="cycle-story-col">
+                        <div class="story-cards-stack">
+                            <div class="story-card card-box active" data-step="0">
+                                <div class="story-step-num">۰۱</div>
+                                <div class="story-icon"><i class="fa-solid fa-circle-play"></i></div>
+                                <h3>دیدن ویدئوهای آموزشی کوتاه و متمرکز</h3>
+                                <p>
+                                    هر مبحث در قالب ویدئوهای باکیفیت، بدون حاشیه و کاملاً کاربردی تدریس می‌شود. به جای حفظ کردن منوها، منطق پشت هر ابزار فیگما و دلیل استفاده از آن در پروژه‌های واقعی را یاد می‌گیرید.
+                                </p>
+                                <div class="story-tip"><i class="fa-solid fa-lightbulb"></i> نکته: تمرکز روی درک مفاهیم پایه مثل Constraints و Auto Layout</div>
+                            </div>
+
+                            <div class="story-card card-box" data-step="1">
+                                <div class="story-step-num">۰۲</div>
+                                <div class="story-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                                <h3>انجام تمرین‌های هدفمند بعد از هر درس</h3>
+                                <p>
+                                    بلافاصله پس از مشاهده هر بخش، تمرین‌های کوچک و چالشی در اختیار شما قرار می‌گیرد تا دست شما به شورت‌کات‌ها و محیط نرم‌افزار عادت کند و مفاهیم در حافظه بلندمدت تثبیت شوند.
+                                </p>
+                                <div class="story-tip"><i class="fa-solid fa-lightbulb"></i> نکته: بازسازی المان‌های استاندارد وب و موبایل</div>
+                            </div>
+
+                            <div class="story-card card-box" data-step="2">
+                                <div class="story-step-num">۰۳</div>
+                                <div class="story-icon"><i class="fa-solid fa-layer-group"></i></div>
+                                <h3>انجام پروژه‌های جامع و واقعی بازار کار</h3>
+                                <p>
+                                    در این گام، آموخته‌های پراکنده را کنار هم می‌گذارید و یک محصول کامل (مثل اپلیکیشن هواشناسی، داشبورد مدیریتی یا لندینگ‌پیج فروشگاهی) را از صفر تا صد طراحی می‌کنید تا رزومه قدرتمندی بسازید.
+                                </p>
+                                <div class="story-tip"><i class="fa-solid fa-lightbulb"></i> نکته: خروجی قابل ارائه در پورتفولیو و لینکدین</div>
+                            </div>
+
+                            <div class="story-card card-box" data-step="3">
+                                <div class="story-step-num">۰۴</div>
+                                <div class="story-icon"><i class="fa-solid fa-headset"></i></div>
+                                <h3>رفع مشکل و دریافت بازخورد تخصصی</h3>
+                                <p>
+                                    طبیعی است هنگام کار با چالش روبرو شوید. در سیستم پشتیبانی دوره، فایل فیگمای شما بررسی می‌شود، ایرادات ترازبندی، فاصله‌گذاری یا رنگ‌بندی اصلاح شده و به تمام سوالات شما پاسخ داده می‌شود.
+                                </p>
+                                <div class="story-tip"><i class="fa-solid fa-lightbulb"></i> نکته: پشتیبانی مستقیم و بررسی فایل‌های تمرین</div>
+                            </div>
+
+                            <div class="story-card card-box" data-step="4">
+                                <div class="story-step-num">۰۵</div>
+                                <div class="story-icon"><i class="fa-solid fa-chart-line"></i></div>
+                                <h3>ارزیابی نهایی و شروع چرخه سطح بعدی</h3>
+                                <p>
+                                    در پایان هر فصل، پروژه شما بر اساس چک‌لیست استانداردهای UI/UX ارزیابی می‌شود. پس از تایید و کسب امتیاز لازم، با آمادگی کامل وارد فصل بعدی و چالشی پیشرفته‌تر می‌شوید.
+                                </p>
+                                <div class="story-tip"><i class="fa-solid fa-lightbulb"></i> نکته: سنجش پیشرفت واقعی قبل از رفتن به مبحث جدید</div>
+                            </div>
+                        </div>
+
+                        <!-- Step Indicator Dots -->
+                        <div class="story-dots">
+                            <span class="story-dot active" data-step="0"></span>
+                            <span class="story-dot" data-step="1"></span>
+                            <span class="story-dot" data-step="2"></span>
+                            <span class="story-dot" data-step="3"></span>
+                            <span class="story-dot" data-step="4"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Draggable Sample Projects Slider -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">پورتفولیو و خروجی دوره</span>
+                <h2 class="section-title">نمونه پروژه‌هایی که در دوره طراحی می‌کنید</h2>
+                <p class="section-desc">برای جابجایی بین اسلایدها، روی تصاویر کلیک کنید و به چپ یا راست بکشید (Drag)</p>
+            </div>
+
+            <div class="slider-3d-wrapper" id="projects-slider-wrapper">
+                <div class="slider-3d-stage" id="projects-stage">
+                    <!-- Slides injected/managed by JS -->
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-arrow prev-btn" id="proj-prev" aria-label="اسلاید قبلی">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                    <div class="slider-caption" id="proj-caption">طراحی رابط کاربری شبکه اجتماعی (تم تاریک)</div>
+                    <button class="slider-arrow next-btn" id="proj-next" aria-label="اسلاید بعدی">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Testimonials Draggable Slider -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">تجربه دانشجویان</span>
+                <h2 class="section-title">دیدگاه شرکت‌کنندگان دوره</h2>
+                <p class="section-desc">با کلیک و کشیدن کارت‌ها (Drag) نظرات دانشجویان را مرور کنید</p>
+            </div>
+
+            <div class="testimonials-viewport" id="testimonials-viewport">
+                <div class="testimonials-track" id="testimonials-track">
+                    <!-- 8 Random Student Testimonials rendered by JS -->
+                </div>
+            </div>
+
+            <div class="testimonials-controls">
+                <button class="slider-arrow" id="testi-prev" aria-label="نظر قبلی"><i class="fa-solid fa-chevron-right"></i></button>
+                <div class="testi-dots" id="testi-dots"></div>
+                <button class="slider-arrow" id="testi-next" aria-label="نظر بعدی"><i class="fa-solid fa-chevron-left"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing & Enrollment Section -->
+    <section id="pricing" class="section pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">سرمایه‌گذاری روی مهارت</span>
+                <h2 class="section-title">ثبت‌نام در دوره جامع طراحی UI با فیگما</h2>
+                <p class="section-desc">دسترسی همیشگی به تمام ویدئوها، فایل‌های تمرینی، آپدیت‌های آینده و پشتیبانی تخصصی</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Right Side: Payment Methods -->
+                <div class="payment-methods-col card-box">
+                    <h3>روش پرداخت خود را انتخاب کنید</h3>
+                    <p class="payment-subtitle">تمامی روش‌ها شامل دسترسی آنی به پنل دوره و پشتیبانی کامل هستند:</p>
+
+                    <div class="payment-options">
+                        <label class="payment-option active">
+                            <input type="radio" name="payment_method" value="gateway" checked>
+                            <div class="option-icon"><i class="fa-solid fa-credit-card"></i></div>
+                            <div class="option-details">
+                                <strong>پرداخت مستقیم (درگاه بانکی)</strong>
+                                <span>پرداخت آنلاین با تمامی کارت‌های عضو شتاب و فعال‌سازی آنی دوره</span>
+                            </div>
+                            <div class="option-check"><i class="fa-solid fa-circle-check"></i></div>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment_method" value="card_to_card">
+                            <div class="option-icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
+                            <div class="option-details">
+                                <strong>پرداخت کارت به کارت</strong>
+                                <span>انتقال وجه به شماره کارت مدرس و ثبت کد پیگیری در پنل کاربری</span>
+                            </div>
+                            <div class="option-check"><i class="fa-solid fa-circle-check"></i></div>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment_method" value="installment">
+                            <div class="option-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                            <div class="option-details">
+                                <strong>پرداخت اقساطی (۴ قسط بدون کارمزد)</strong>
+                                <span>مبلغ هر قسط: <strong>۴۴۷,۵۰۰ تومان</strong> (پرداخت قسط اول هنگام ثبت‌نام)</span>
+                            </div>
+                            <div class="option-check"><i class="fa-solid fa-circle-check"></i></div>
+                        </label>
+                    </div>
+
+                    <div class="course-perks">
+                        <div class="perk-item"><i class="fa-solid fa-infinity"></i> دسترسی مادام‌العمر و بدون محدودیت</div>
+                        <div class="perk-item"><i class="fa-solid fa-certificate"></i> گواهینامه معتبر پایان دوره</div>
+                        <div class="perk-item"><i class="fa-solid fa-folder-open"></i> دریافت فایل‌های منبع (Figma Files)</div>
+                    </div>
+                </div>
+
+                <!-- Left Side: Price Card, Countdown & Checkout CTA -->
+                <div class="checkout-col card-box">
+                    <div class="discount-ribbon">۴۰٪ تخفیف ویژه</div>
+
+                    <div class="countdown-box">
+                        <span class="countdown-label"><i class="fa-regular fa-clock"></i> زمان باقی‌مانده تا پایان تخفیف ویژه:</span>
+                        <div class="countdown-timer" id="countdown-timer">
+                            <div class="time-unit">
+                                <span id="cd-hours">23</span>
+                                <small>ساعت</small>
+                            </div>
+                            <span class="time-sep">:</span>
+                            <div class="time-unit">
+                                <span id="cd-minutes">59</span>
+                                <small>دقیقه</small>
+                            </div>
+                            <span class="time-sep">:</span>
+                            <div class="time-unit">
+                                <span id="cd-seconds">59</span>
+                                <small>ثانیه</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="price-breakdown">
+                        <div class="original-price-row">
+                            <span>قیمت اصلی دوره:</span>
+                            <del>۲,۹۸۰,۰۰۰ تومان</del>
+                        </div>
+                        <div class="discount-amount-row">
+                            <span>تخفیف جشنواره (۴۰٪):</span>
+                            <span class="discount-val">۱,۱۹۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="final-price-row">
+                            <span>مبلغ قابل پرداخت:</span>
+                            <div class="final-price">
+                                <strong>۱,۷۹۰,۰۰۰</strong>
+                                <span>تومان</span>
+                            </div>
+                        </div>
+                        <div class="installment-note" id="installment-summary" style="display: none;">
+                            پرداخت قسط اول امروز: <strong>۴۴۷,۵۰۰ تومان</strong> (۴ قسط ماهانه)
+                        </div>
+                    </div>
+
+                    <button id="buy-course-btn" class="btn btn-primary btn-block btn-lg">
+                        <i class="fa-solid fa-lock"></i>
+                        <span>پرداخت و ثبت‌نام قطعی در دوره</span>
+                    </button>
+
+                    <div class="guarantee-box">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div>
+                            <strong>ضمانت ۱۰۰٪ بازگشت وجه</strong>
+                            <p>در صورت عدم رضایت از کیفیت آموزش تا ۷ روز، کل مبلغ بدون قید و شرط بازگردانده می‌شود.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Courses by Instructor (4 Columns, Randomized) -->
+    <section id="other-courses" class="section other-courses-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">ادامه مسیر یادگیری</span>
+                <h2 class="section-title">سایر دوره‌های آموزشی مدرس</h2>
+                <p class="section-desc">مهارت‌های طراحی و برنامه‌نویسی خود را با دوره‌های مکمل تکمیل کنید</p>
+            </div>
+
+            <div class="courses-grid-4" id="other-courses-grid">
+                <!-- 4 Random Courses rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#hero" class="brand footer-brand">
+                        <span class="brand-icon"><i class="fa-brands fa-figma"></i></span>
+                        <span class="brand-text">آکادمی UI/UX</span>
+                    </a>
+                    <p>
+                        مرجع تخصصی آموزش طراحی رابط کاربری (UI)، تجربه کاربری (UX) و طراحی سیستم‌های مدرن با فیگما. ما به دانشجویان و علاقه‌مندان کمک می‌کنیم تا با یادگیری پروژه‌محور، وارد بازار کار حرفه‌ای شوند.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="https://github.com/hamedmoody" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com/in/hamedmoody" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com/hamedmoody" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://t.me/hamedmoody" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="https://twitter.com/hamedmoody" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>دسترسی سریع</h4>
+                    <ul>
+                        <li><a href="#hero">معرفی دوره فیگما</a></li>
+                        <li><a href="#instructor">درباره حامد مودی</a></li>
+                        <li><a href="#roadmap">متدولوژی و مسیر یادگیری</a></li>
+                        <li><a href="#projects">نمونه پروژه‌های دانشجویان</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>لینک‌های مهم سایت</h4>
+                    <ul>
+                        <li><a href="#pricing">شرایط ثبت‌نام و اقساط</a></li>
+                        <li><a href="#pricing">قوانین ضمانت بازگشت وجه</a></li>
+                        <li><a href="#other-courses">همه دوره‌های آموزشی</a></li>
+                        <li><a href="#testimonials">دیدگاه‌های دانشجویان</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>عضویت در خبرنامه آموزشی</h4>
+                    <p>برای دریافت منابع رایگان فیگما، پلاگین‌های کاربردی و کدهای تخفیف ایمیل خود را وارد کنید:</p>
+                    <form id="newsletter-form" class="newsletter-form">
+                        <input type="email" id="newsletter-email" placeholder="ایمیل شما (مثلاً: ali@example.com)" required>
+                        <button type="submit" class="btn btn-primary">عضویت</button>
+                    </form>
+                    <span id="newsletter-msg" class="newsletter-msg"></span>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© ۱۴۰۵ تمامی حقوق برای آکادمی طراحی رابط کاربری (حامد مودی) محفوظ است.</p>
+                <span class="version-tag">نسخه صفحه: v1.0.0</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Primary Color Picker (Bottom Left) -->
+    <div class="color-picker-widget" id="color-picker-widget">
+        <button class="color-picker-toggle" id="color-picker-toggle" title="تغییر رنگ اصلی سایت" aria-label="انتخاب رنگ اصلی">
+            <i class="fa-solid fa-palette"></i>
+        </button>
+        <div class="color-picker-panel" id="color-picker-panel">
+            <span class="picker-title">رنگ اصلی قالب:</span>
+            <div class="color-swatches">
+                <button class="swatch active" data-primary="#f97316" data-hover="#ea580c" data-rgb="249, 115, 22" style="background-color: #f97316;" title="نارنجی (پیش‌فرض)"></button>
+                <button class="swatch" data-primary="#2563eb" data-hover="#1d4ed8" data-rgb="37, 99, 235" style="background-color: #2563eb;" title="آبی اقیانوسی"></button>
+                <button class="swatch" data-primary="#7c3aed" data-hover="#6d28d9" data-rgb="124, 58, 237" style="background-color: #7c3aed;" title="بنفش رویال"></button>
+                <button class="swatch" data-primary="#10b981" data-hover="#059669" data-rgb="16, 185, 129" style="background-color: #10b981;" title="سبز زمردی"></button>
+                <button class="swatch" data-primary="#e11d48" data-hover="#be123c" data-rgb="225, 29, 72" style="background-color: #e11d48;" title="سرخابی مدرن"></button>
+                <button class="swatch" data-primary="#0d9488" data-hover="#0f766e" data-rgb="13, 148, 136" style="background-color: #0d9488;" title="فیروزه‌ای"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Purchase Confirmation Modal ("برای خرید مطمئنی") -->
+    <div class="modal-backdrop" id="confirm-modal">
+        <div class="modal-box card-box">
+            <div class="modal-icon warning-icon">
+                <i class="fa-solid fa-circle-question"></i>
+            </div>
+            <h3>تایید نهایی ثبت‌نام</h3>
+            <p class="modal-question">برای خرید مطمئنی؟</p>
+            <p class="modal-subtext" id="modal-payment-detail">روش انتخابی: پرداخت مستقیم از طریق درگاه بانکی به مبلغ ۱,۷۹۰,۰۰۰ تومان</p>
+            <div class="modal-actions">
+                <button id="confirm-yes-btn" class="btn btn-primary">بله، انتقال به درگاه پرداخت</button>
+                <button id="confirm-no-btn" class="btn btn-outline">انصراف</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Modal (Login / Register) -->
+    <div class="modal-backdrop" id="auth-modal">
+        <div class="modal-box card-box">
+            <button class="modal-close" id="auth-close-btn" aria-label="بستن"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-icon">
+                <i class="fa-solid fa-user-graduate"></i>
+            </div>
+            <h3>ورود یا عضویت در آکادمی</h3>
+            <p class="modal-subtext">برای دسترسی به پنل کاربری و ثبت‌نام در دوره‌ها شماره موبایل خود را وارد کنید</p>
+            <form id="auth-form" class="auth-form">
+                <input type="tel" id="auth-phone" placeholder="شماره موبایل (مثلاً: 09123456789)" pattern="09[0-9]{9}" required>
+                <button type="submit" class="btn btn-primary btn-block">ارسال کد تایید</button>
+            </form>
+            <p id="auth-feedback" class="auth-feedback"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

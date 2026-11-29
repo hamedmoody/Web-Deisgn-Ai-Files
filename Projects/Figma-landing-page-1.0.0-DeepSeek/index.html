@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>دوره جامع طراحی رابط کاربری با فیگما | حامد مودی</title>
+<meta name="description" content="طراحی رابط کاربری به صورت مبتدی تا حرفه‌ای با مثال‌های به‌روز و کاربردی. ثبت‌نام دوره جامع فیگما." />
+<meta name="theme-color" content="#f97316" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ================= نوار بالا ================= -->
+<header class="navbar" id="navbar">
+  <div class="scroll-progress"><span id="scrollProgress"></span></div>
+  <div class="container nav-inner">
+    <a href="#hero" class="brand">
+      <span class="brand-mark">F</span>
+      <span class="brand-text">آکادمی فیگما</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#hero" class="nav-link active">خانه</a>
+      <a href="#instructor" class="nav-link">مدرس</a>
+      <a href="#projects" class="nav-link">نمونه‌کارها</a>
+      <a href="#testimonials" class="nav-link">نظرات</a>
+      <a href="#pricing" class="nav-link">قیمت</a>
+      <a href="#courses" class="nav-link">سایر دوره‌ها</a>
+      <a href="#skills" class="nav-link">مهارت‌ها</a>
+      <a href="#journey" class="nav-link">مسیر یادگیری</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" aria-label="تغییر تم">
+        <svg class="ico-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.5"></circle>
+          <path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"></path>
+        </svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+        </svg>
+      </button>
+      <a href="#pricing" class="btn btn-primary btn-sm nav-cta">ورود / ثبت‌نام</a>
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="منو">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ================= هدر ================= -->
+  <section class="section hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="badge">🔥 تخفیف ویژه ثبت‌نام — فقط تا ۲۴ ساعت آینده</span>
+        <h1 class="hero-title">دوره جامع طراحی رابط کاربری با فیگما</h1>
+        <p class="hero-slogan">طراحی رابط کاربری به صورت مبتدی تا حرفه‌ای با مثال‌های به‌روز و کاربردی</p>
+        <p class="hero-desc">
+          این دوره برای <strong>دانش‌آموزان، دانشجویان</strong> و هر کسی است که می‌خواهد
+          برای سایت و اپلیکیشن خودش یک ظاهر حرفه‌ای و قابل‌اعتماد بسازد.
+        </p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">ثبت‌نام و خرید دوره</a>
+          <a href="#projects" class="btn btn-ghost">مشاهده نمونه‌کارها</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>+۴۲</strong><span>ساعت آموزش</span></li>
+          <li><strong>۷</strong><span>پروژه عملی</span></li>
+          <li><strong>+۳۲۰۰</strong><span>دانشجو</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-media card">
+        <video
+          class="hero-video"
+          controls
+          muted
+          playsinline
+          preload="none"
+          poster="https://www.daneshjooyar.com/wp-content/uploads/2025/10/Figma-Training-Course-q80.webp">
+          <source src="https://dl.daneshjooyar.com/mvie/Moodi_Hamed/Ui-Deisgn-with-Figma/Dashboard-Timelaps-25fps.mp4" type="video/mp4" />
+          مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+        </video>
+        <div class="hero-media-caption">
+          <span class="dot"></span> دموی دوره — تایم‌لپس طراحی داشبورد
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= درباره مدرس ================= -->
+  <section class="section" id="instructor">
+    <div class="container">
+      <div class="section-head">
+        <h2>درباره مدرس</h2>
+        <p>کسی که مسیر طراحی را قدم‌به‌قدم رفته و آن را ساده‌تر از آنچه فکر می‌کنی به تو یاد می‌دهد.</p>
+      </div>
+
+      <div class="instructor-grid">
+        <div class="orbit-wrap">
+          <div class="orbit">
+            <div class="orbit-ring"></div>
+            <div class="orbit-icons">
+              <a class="orbit-item" style="--i:0" href="https://github.com/hamedmoody" target="_blank" rel="noopener" aria-label="گیت‌هاب">
+                <span class="oi-rot"><span class="oi-ico">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.8 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.8-5.8 7.8-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+                </span></span>
+              </a>
+              <a class="orbit-item" style="--i:1" href="https://linkedin.com/in/hamedmoody" target="_blank" rel="noopener" aria-label="لینکدین">
+                <span class="oi-rot"><span class="oi-ico">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+                </span></span>
+              </a>
+              <a class="orbit-item" style="--i:2" href="https://instagram.com/hamedmoody" target="_blank" rel="noopener" aria-label="اینستاگرام">
+                <span class="oi-rot"><span class="oi-ico">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></svg>
+                </span></span>
+              </a>
+              <a class="orbit-item" style="--i:3" href="https://t.me/hamedmoody" target="_blank" rel="noopener" aria-label="تلگرام">
+                <span class="oi-rot"><span class="oi-ico">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M21.9 4.3 18.6 20c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.3l-4.8-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+                </span></span>
+              </a>
+              <a class="orbit-item" style="--i:4" href="https://twitter.com/hamedmoody" target="_blank" rel="noopener" aria-label="توییتر">
+                <span class="oi-rot"><span class="oi-ico">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.9 2H22l-7.1 8.1L23.2 22h-6.5l-5.1-6.7L5.8 22H2.7l7.6-8.7L1.5 2h6.7l4.6 6.1L18.9 2zm-1.1 18h1.7L7.3 3.7H5.5L17.8 20z"/></svg>
+                </span></span>
+              </a>
+            </div>
+            <img class="orbit-photo" src="https://www.daneshjooyar.com/wp-content/uploads/2026/05/69feb91ad9f74.jpg" alt="حامد مودی — مدرس دوره" />
+          </div>
+          <p class="orbit-id">@hamedmoody</p>
+        </div>
+
+        <div class="instructor-copy">
+          <h3>حامد مودی</h3>
+          <p class="instructor-role">طراح رابط و تجربه کاربری • مدرس دوره‌های فیگما</p>
+          <p>
+            بیش از ۸ سال است که در تیم‌های محصول، رابط کاربری اپلیکیشن‌ها و سایت‌های بزرگ را
+            طراحی می‌کنم. در این سال‌ها یاد گرفتم که مشکل بیشتر افراد «نداشتن استعداد» نیست،
+            بلکه نداشتن یک <strong>مسیر مشخص و تمرین درست</strong> است.
+          </p>
+          <p>
+            در این دوره همان مسیری را به تو می‌دهم که خودم رفته‌ام؛ از اولین فریم در فیگما
+            تا تحویل یک پروژه واقعی به تیم توسعه.
+          </p>
+          <ul class="instructor-facts">
+            <li>+۸ سال تجربه طراحی محصول</li>
+            <li>+۳۲۰۰ دانشجوی فعال</li>
+            <li>مدرس دوره‌های تخصصی فیگما</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= نمونه پروژه‌ها ================= -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2>نمونه پروژه‌های دوره</h2>
+        <p>با موس بگیر و بکش؛ می‌توانی چند اسلاید جلوتر یا عقب‌تر هم بروی.</p>
+      </div>
+    </div>
+
+    <div class="slider3d" id="projectsSlider">
+      <div class="slider3d-stage" id="stage3d"></div>
+      <div class="slider3d-controls">
+        <button class="round-btn" id="prev3d" aria-label="قبلی">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="slider-dots" id="dots3d"></div>
+        <button class="round-btn" id="next3d" aria-label="بعدی">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= نظرات کاربران ================= -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <h2>نظرات کاربران</h2>
+        <p>تجربه واقعی دانشجوهایی که این مسیر را رفته‌اند.</p>
+      </div>
+
+      <div class="tslider" id="tslider">
+        <div class="tslider-track" id="ttrack"></div>
+      </div>
+
+      <div class="tslider-controls">
+        <button class="round-btn" id="tprev" aria-label="قبلی">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="slider-dots" id="tdots"></div>
+        <button class="round-btn" id="tnext" aria-label="بعدی">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= قیمت و فروش ================= -->
+  <section class="section section-alt" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <h2>قیمت و ثبت‌نام</h2>
+        <p>هر روش پرداختی که برایت راحت‌تر است را انتخاب کن.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pay-methods">
+          <label class="pay-card card">
+            <input type="radio" name="pay" value="gateway" checked />
+            <span class="pay-radio"></span>
+            <div class="pay-body">
+              <div class="pay-head">
+                <strong>درگاه پرداخت مستقیم</strong>
+                <span class="tag">پیشنهاد ما</span>
+              </div>
+              <p>پرداخت آنلاین و امن با تمام کارت‌های عضو شتاب؛ دسترسی بلافاصله پس از پرداخت.</p>
+            </div>
+          </label>
+
+          <label class="pay-card card">
+            <input type="radio" name="pay" value="card" />
+            <span class="pay-radio"></span>
+            <div class="pay-body">
+              <div class="pay-head"><strong>کارت به کارت</strong></div>
+              <p>مبلغ را به کارت زیر واریز کنید و رسید را در پشتیبانی ارسال کنید.</p>
+              <div class="card-number" dir="ltr">6037 9977 1234 5678</div>
+            </div>
+          </label>
+
+          <label class="pay-card card">
+            <input type="radio" name="pay" value="installment" />
+            <span class="pay-radio"></span>
+            <div class="pay-body">
+              <div class="pay-head">
+                <strong>پرداخت اقساطی</strong>
+                <span class="tag tag-soft">۳ قسط</span>
+              </div>
+              <p>هر قسط <strong class="accent">۵۰۰٬۰۰۰ تومان</strong> — بدون نیاز به چک یا ضامن.</p>
+            </div>
+          </label>
+        </div>
+
+        <div class="price-box card">
+          <span class="price-badge">۵۰٪ تخفیف</span>
+          <div class="price-row">
+            <span class="price-label">قیمت اصلی</span>
+            <span class="price-old">۲٬۹۸۰٬۰۰۰ تومان</span>
+          </div>
+          <div class="price-row price-final-row">
+            <span class="price-label">قیمت نهایی</span>
+            <span class="price-final">۱٬۴۹۰٬۰۰۰ <small>تومان</small></span>
+          </div>
+
+          <div class="countdown-wrap">
+            <span class="countdown-title">⏳ پایان تخفیف ویژه</span>
+            <div class="countdown" id="countdown">
+              <div class="cd-item"><span id="cd-h">00</span><small>ساعت</small></div>
+              <div class="cd-item"><span id="cd-m">00</span><small>دقیقه</small></div>
+              <div class="cd-item"><span id="cd-s">00</span><small>ثانیه</small></div>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block" id="buyBtn">پرداخت و ثبت‌نام</button>
+
+          <p class="guarantee">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 8.2-7 9-4-.8-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            ۷ روز ضمانت بازگشت وجه، بدون هیچ سؤالی
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= سایر دوره‌های مدرس ================= -->
+  <section class="section" id="courses">
+    <div class="container">
+      <div class="section-head">
+        <h2>سایر دوره‌های مدرس</h2>
+        <p>اگر این دوره را دوست داشتی، این‌ها هم مسیر تو را کامل می‌کنند.</p>
+      </div>
+      <div class="courses-grid" id="coursesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= مهارت‌ها ================= -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <h2>مهارت‌هایی که یاد می‌گیری</h2>
+        <p>از ابزارهای طراحی تا تفکر تجربه کاربری؛ همه در یک مسیر.</p>
+      </div>
+      <div class="skills-wrap" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= طبق برنامه پیش برو ================= -->
+  <section class="journey" id="journey">
+    <div class="journey-sticky">
+      <div class="container">
+        <div class="section-head journey-head">
+          <h2>طبق برنامه پیش برو</h2>
+          <p>شما یک چرخه یادگیری را مرتب تکرار می‌کنید؛ اسکرول کن تا مرحله‌به‌مرحله جلو بروی.</p>
+        </div>
+
+        <div class="journey-grid">
+          <div class="cycle" id="cycle">
+            <svg class="cycle-svg" viewBox="0 0 300 300" aria-hidden="true">
+              <circle class="ring-bg" cx="150" cy="150" r="120"></circle>
+              <circle class="ring-fill" id="ringFill" cx="150" cy="150" r="120"></circle>
+            </svg>
+
+            <div class="cycle-nodes">
+              <div class="cycle-node" style="--i:0" data-node="0"><span>۱</span><em>دیدن ویدئو</em></div>
+              <div class="cycle-node" style="--i:1" data-node="1"><span>۲</span><em>انجام تمرین</em></div>
+              <div class="cycle-node" style="--i:2" data-node="2"><span>۳</span><em>انجام پروژه</em></div>
+              <div class="cycle-node" style="--i:3" data-node="3"><span>۴</span><em>رفع مشکل</em></div>
+              <div class="cycle-node" style="--i:4" data-node="4"><span>۵</span><em>ارزیابی</em></div>
+            </div>
+
+            <div class="cycle-center">
+              <strong>چرخه</strong>
+              <span>یادگیری</span>
+            </div>
+          </div>
+
+          <div class="journey-text" id="journeyText">
+            <article class="jstep active" data-step="0">
+              <span class="jstep-num">مرحله ۱</span>
+              <h3>دیدن ویدئو</h3>
+              <p>هر فصل با یک ویدئوی کوتاه و کاربردی شروع می‌شود؛ بدون حاشیه، دقیقاً همان چیزی که برای ساختن یک رابط کاربری حرفه‌ای لازم داری.</p>
+            </article>
+            <article class="jstep" data-step="1">
+              <span class="jstep-num">مرحله ۲</span>
+              <h3>انجام تمرین</h3>
+              <p>همان لحظه بعد از ویدئو، یک تمرین کوچک انجام می‌دهی تا آموخته‌ها در ذهنت تثبیت شود؛ نه اینکه فقط تماشاگر باشی.</p>
+            </article>
+            <article class="jstep" data-step="2">
+              <span class="jstep-num">مرحله ۳</span>
+              <h3>انجام پروژه</h3>
+              <p>تمرین‌ها را در قالب یک پروژه واقعی کنار هم می‌گذاری؛ از وایرفریم تا پروتوتایپ نهایی و تحویل به تیم توسعه.</p>
+            </article>
+            <article class="jstep" data-step="3">
+              <span class="jstep-num">مرحله ۴</span>
+              <h3>رفع مشکل</h3>
+              <p>پروژه‌ات بررسی می‌شود و ایرادها با بازخورد دقیق و مرحله‌به‌مرحله برطرف می‌شوند؛ همین‌جاست که واقعاً رشد می‌کنی.</p>
+            </article>
+            <article class="jstep" data-step="4">
+              <span class="jstep-num">مرحله ۵</span>
+              <h3>ارزیابی</h3>
+              <p>در پایان هر دور، سطح مهارتت ارزیابی می‌شود و مسیر دور بعدی مشخص می‌شود. و بعد؟ چرخه دوباره از نو شروع می‌شود.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= فوتر ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">F</span>
+        <span class="brand-text">آکادمی فیگما</span>
+      </a>
+      <p class="footer-about">
+        آکادمی فیگما، مرجع آموزش طراحی رابط و تجربه کاربری به زبان ساده؛
+        با تمرین، پروژه و بازخورد واقعی.
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/hamedmoody" target="_blank" rel="noopener" aria-label="گیت‌هاب">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.8 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.8-5.8 7.8-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/hamedmoody" target="_blank" rel="noopener" aria-label="لینکدین">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+        </a>
+        <a href="https://instagram.com/hamedmoody" target="_blank" rel="noopener" aria-label="اینستاگرام">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://t.me/hamedmoody" target="_blank" rel="noopener" aria-label="تلگرام">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.9 4.3 18.6 20c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.3l-4.8-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+        </a>
+        <a href="https://twitter.com/hamedmoody" target="_blank" rel="noopener" aria-label="توییتر">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18.9 2H22l-7.1 8.1L23.2 22h-6.5l-5.1-6.7L5.8 22H2.7l7.6-8.7L1.5 2h6.7l4.6 6.1L18.9 2zm-1.1 18h1.7L7.3 3.7H5.5L17.8 20z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>لینک‌های مهم</h4>
+      <ul class="footer-links">
+        <li><a href="#hero">صفحه اصلی</a></li>
+        <li><a href="#instructor">درباره مدرس</a></li>
+        <li><a href="#projects">نمونه‌کارها</a></li>
+        <li><a href="#pricing">قیمت و ثبت‌نام</a></li>
+        <li><a href="#journey">مسیر یادگیری</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>پشتیبانی</h4>
+      <ul class="footer-links">
+        <li><a href="#pricing">سؤالات متداول</a></li>
+        <li><a href="#pricing">شرایط بازگشت وجه</a></li>
+        <li><a href="#pricing">راهنمای خرید</a></li>
+        <li><a href="#testimonials">نظرات دانشجویان</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>عضویت در خبرنامه</h4>
+      <p class="footer-about">جدیدترین آموزش‌ها و تخفیف‌ها را اول از همه دریافت کن.</p>
+      <form class="newsletter" id="newsletterForm">
+        <input type="email" placeholder="ایمیل شما" required aria-label="ایمیل" />
+        <button type="submit" class="btn btn-primary btn-sm">عضویت</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© ۲۰۲۵ آکادمی فیگما — تمام حقوق محفوظ است.</p>
+    <p>ساخته‌شده با ❤️ برای طراح‌های فردا</p>
+  </div>
+</footer>
+
+<!-- ================= انتخابگر رنگ اصلی ================= -->
+<div class="color-picker" id="colorPicker">
+  <div class="cp-panel">
+    <span class="cp-title">رنگ اصلی</span>
+    <div class="cp-swatches">
+      <button class="cp-swatch" data-color="#f97316" style="--c:#f97316" aria-label="نارنجی"></button>
+      <button class="cp-swatch" data-color="#3b82f6" style="--c:#3b82f6" aria-label="آبی"></button>
+      <button class="cp-swatch" data-color="#10b981" style="--c:#10b981" aria-label="سبز"></button>
+      <button class="cp-swatch" data-color="#8b5cf6" style="--c:#8b5cf6" aria-label="بنفش"></button>
+      <button class="cp-swatch" data-color="#f43f5e" style="--c:#f43f5e" aria-label="سرخ"></button>
+      <button class="cp-swatch" data-color="#0ea5e9" style="--c:#0ea5e9" aria-label="فیروزه‌ای"></button>
+    </div>
+  </div>
+  <button class="cp-toggle" id="cpToggle" aria-label="انتخاب رنگ اصلی">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 0-4H13a2 2 0 0 1 0-4h3.5A4.5 4.5 0 0 0 21 8.5C21 5.5 17 3 12 3z"/>
+      <circle cx="7.5" cy="10.5" r="1.1" fill="currentColor" stroke="none"/>
+      <circle cx="10" cy="6.8" r="1.1" fill="currentColor" stroke="none"/>
+      <circle cx="14.5" cy="7.2" r="1.1" fill="currentColor" stroke="none"/>
+    </svg>
+  </button>
+</div>
+
+<!-- ================= مودال تأیید خرید ================= -->
+<div class="modal-backdrop" id="buyModal" aria-hidden="true">
+  <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="buyModalTitle">
+    <div class="modal-icon">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+    </div>
+    <h3 id="buyModalTitle">برای خرید مطمئنی؟</h3>
+    <p>با کلیک روی «بله، مطمئنم» به درگاه پرداخت منتقل می‌شوی.</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="confirmBuy">بله، مطمئنم</button>
+      <button class="btn btn-ghost" id="cancelBuy">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
