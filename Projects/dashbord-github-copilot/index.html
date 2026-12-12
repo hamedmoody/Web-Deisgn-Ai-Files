@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11131a">
+  <title>پیشخوان | نوا</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="نوا، صفحه اصلی">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 23.5 16 6l9 17.5h-6.1L16 16l-2.9 7.5H7Z" fill="currentColor"/><circle cx="23.7" cy="8.3" r="2.3" fill="currentColor"/></svg></span>
+        <span class="brand-name">نوا<span>.</span></span>
+      </a>
+
+      <div class="workspace-switcher">
+        <span class="workspace-avatar">N</span>
+        <span class="workspace-copy"><strong>استودیو نوا</strong><small>فضای کاری تیمی</small></span>
+        <svg class="switcher-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+      </div>
+
+      <p class="nav-caption">منوی اصلی</p>
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a class="nav-link active" href="#overview" data-page="نمای کلی">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg><span>نمای کلی</span>
+        </a>
+        <a class="nav-link" href="#projects" data-page="پروژه‌ها">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h7l2 2h8v9a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-11Z"/><path d="M3.5 9.5h17"/></svg><span>پروژه‌ها</span><span class="nav-count">۴</span>
+        </a>
+        <a class="nav-link" href="#orders" data-page="سفارش‌ها">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span>سفارش‌ها</span><span class="nav-count">۵</span>
+        </a>
+        <a class="nav-link" href="#analytics" data-page="گزارش‌ها">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16"/><path d="m7 15 4-4 3 2 5-6"/></svg><span>گزارش‌ها</span>
+        </a>
+        <a class="nav-link" href="#team" data-page="اعضای تیم">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>اعضای تیم</span>
+        </a>
+        <a class="nav-link" href="#messages" data-page="پیام‌ها">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg><span>پیام‌ها</span><span class="unread-dot"></span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-promo">
+          <span class="promo-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 14 1.2 2.3L22.5 17 20.2 18 19 20.5 18 18l-2.5-1 2.5-.7L19 14Z"/></svg></span>
+          <strong>نوا پرو</strong>
+          <p>با امکانات بیشتر، سریع‌تر رشد کن.</p>
+          <button type="button" class="upgrade-button">ارتقای حساب <span>←</span></button>
+        </div>
+        <a class="nav-link" href="#settings" data-page="تنظیمات">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1a1.7 1.7 0 1 1-2.4 2.4l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a1.7 1.7 0 1 1-3.4 0v-.2a1.7 1.7 0 0 0-2.9-1.2l-.1.1a1.7 1.7 0 1 1-2.4-2.4l.1-.1a1.7 1.7 0 0 0-1.2-2.9H4a1.7 1.7 0 1 1 0-3.4h.2a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a1.7 1.7 0 1 1 2.4-2.4l.1.1a1.7 1.7 0 0 0 2.9-1.2V2a1.7 1.7 0 1 1 3.4 0v.2a1.7 1.7 0 0 0 2.9 1.2l.1-.1a1.7 1.7 0 1 1 2.4 2.4l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a1.7 1.7 0 1 1 0 3.4h-.2a1.7 1.7 0 0 0-1.2 2.9Z"/></svg><span>تنظیمات</span>
+        </a>
+        <button type="button" class="profile-button">
+          <span class="avatar avatar-user">م</span>
+          <span class="profile-copy"><strong>مریم رضایی</strong><small>مدیر حساب</small></span>
+          <svg class="more-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" type="button" aria-label="باز کردن منو" id="menuToggle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="breadcrumb"><span>فضای کاری</span><span class="crumb-separator">/</span><strong>نمای کلی</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="searchInput" type="search" placeholder="جستجو..." aria-label="جستجو">
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="icon-button theme-toggle" type="button" id="themeToggle" aria-label="تغییر به حالت روشن" title="تغییر تم">
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+          </button>
+          <button class="icon-button notification-button" type="button" id="notificationButton" aria-label="اعلان‌ها">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span class="notification-dot"></span>
+          </button>
+          <span class="avatar avatar-user top-avatar">م</span>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div id="dashboardPage">
+        <section class="welcome-row">
+          <div>
+            <p class="eyebrow"><span class="status-pulse"></span> پنج‌شنبه، ۲۰ آذر ۱۴۰۵</p>
+            <h1>روزت بخیر، مریم <span class="wave">✦</span></h1>
+            <p class="welcome-subtitle">اینجا خلاصه‌ای از اتفاقات فضای کاری‌ات رو می‌بینی.</p>
+          </div>
+          <button class="primary-button" id="newProjectButton" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> پروژه جدید
+          </button>
+        </section>
+
+        <section class="stats-grid" aria-label="آمار کلی">
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon violet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h7l2 2h8v9a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-11Z"/><path d="M3.5 9.5h17"/></svg></span><span class="stat-menu">•••</span></div>
+            <p class="stat-label">کل پروژه‌ها</p><div class="stat-value-row"><strong class="stat-value">۲۴</strong><span class="trend positive">↗ ۱۲.۵٪</span></div><p class="stat-foot">در مقایسه با ماه گذشته</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="stat-menu">•••</span></div>
+            <p class="stat-label">در حال انجام</p><div class="stat-value-row"><strong class="stat-value">۰۸</strong><span class="trend positive">↗ ۴.۳٪</span></div><p class="stat-foot">۳ پروژه در انتظار بررسی</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span class="stat-menu">•••</span></div>
+            <p class="stat-label">تکمیل‌شده</p><div class="stat-value-row"><strong class="stat-value">۱۶</strong><span class="trend positive">↗ ۸.۲٪</span></div><p class="stat-foot">۲ پروژه در این هفته</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon orange"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></span><span class="stat-menu">•••</span></div>
+            <p class="stat-label">ساعت‌های ثبت‌شده</p><div class="stat-value-row"><strong class="stat-value">۱۲۸<span class="value-unit">ساعت</span></strong><span class="trend negative">↘ ۲.۱٪</span></div><p class="stat-foot">در مقایسه با ماه گذشته</p>
+          </article>
+        </section>
+
+        <section class="overview-grid" id="analytics">
+          <article class="panel activity-panel">
+            <div class="panel-heading">
+              <div><h2>فعالیت‌ها</h2><p>نمای کلی عملکرد پروژه‌ها</p></div>
+              <div class="select-wrap"><select id="chartRange" aria-label="بازه نمودار"><option value="week">این هفته</option><option value="month">این ماه</option><option value="year">امسال</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></div>
+            </div>
+            <div class="chart-summary"><strong id="chartTotal">۱۲,۸۴۰</strong><span>بازدید کل <span class="trend positive">+۱۸.۶٪</span></span></div>
+            <div class="chart-wrap">
+              <div class="chart-y-labels"><span>۴۰۰</span><span>۳۰۰</span><span>۲۰۰</span><span>۱۰۰</span><span>۰</span></div>
+              <div class="chart-area">
+                <div class="chart-grid-lines"><i></i><i></i><i></i><i></i><i></i></div>
+                <svg class="line-chart" viewBox="0 0 720 220" preserveAspectRatio="none" role="img" aria-label="نمودار فعالیت هفتگی">
+                  <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#8468f5" stop-opacity=".24"/><stop offset="100%" stop-color="#8468f5" stop-opacity="0"/></linearGradient></defs>
+                  <path class="chart-fill" d="M0 168 C35 164 48 134 83 145 S130 177 166 130 S215 115 250 128 S298 154 333 101 S380 116 416 85 S465 110 500 75 S550 91 583 54 S630 78 666 39 S699 51 720 25 V220 H0Z"/>
+                  <path class="chart-line" d="M0 168 C35 164 48 134 83 145 S130 177 166 130 S215 115 250 128 S298 154 333 101 S380 116 416 85 S465 110 500 75 S550 91 583 54 S630 78 666 39 S699 51 720 25"/>
+                  <circle class="chart-point" cx="583" cy="54" r="5"/>
+                </svg>
+                <div class="chart-x-labels"><span>ش</span><span>ی</span><span>د</span><span>س</span><span>چ</span><span>پ</span><span>ج</span></div>
+                <div class="chart-tooltip"><strong>۳۴۸</strong><span>چهارشنبه</span></div>
+              </div>
+            </div>
+            <div class="chart-legend"><span><i class="legend-dot purple-dot"></i> بازدید صفحه</span><span><i class="legend-dot pale-dot"></i> فعالیت اعضا</span></div>
+          </article>
+
+          <article class="panel goals-panel">
+            <div class="panel-heading"><div><h2>هدف‌های این ماه</h2><p>تا این لحظه عالی پیش رفتی!</p></div><button class="more-button" type="button" aria-label="گزینه‌های بیشتر">•••</button></div>
+            <div class="goal-ring" role="img" aria-label="۷۵ درصد از هدف ماهانه تکمیل شده"><div class="ring-inner"><strong>۷۵٪</strong><span>تکمیل‌شده</span></div></div>
+            <div class="goal-caption"><span class="goal-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span><strong>۱۲ از ۱۶ هدف</strong><small>۴ هدف دیگر تا پایان ماه</small></span></div>
+            <div class="goal-progress"><span></span></div>
+            <div class="goal-footer"><span>شروع ماه <strong>۱ آذر</strong></span><span>پایان ماه <strong>۳۰ آذر</strong></span></div>
+          </article>
+        </section>
+
+        <section class="bottom-grid">
+          <article class="panel projects-panel" id="projects">
+            <div class="panel-heading">
+              <div><h2>پروژه‌های اخیر</h2><p>آخرین به‌روزرسانی پروژه‌های شما</p></div>
+              <a class="text-link" href="#projects">مشاهده همه <span>←</span></a>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>نام پروژه</th><th>وضعیت</th><th>اعضا</th><th>پیشرفت</th><th>موعد تحویل</th></tr></thead>
+                <tbody id="projectsTable">
+                  <tr data-search="وبسایت فروشگاهی طراحی رابط کاربری"><td><span class="project-symbol project-purple">✦</span><span class="project-name">وب‌سایت فروشگاهی<small>طراحی رابط کاربری</small></span></td><td><span class="badge in-progress">در حال انجام</span></td><td><span class="avatar-stack"><i>م</i><i>ع</i><i>س</i><b>+۲</b></span></td><td><div class="progress-cell"><div class="mini-progress"><i class="progress-purple" style="width:72%"></i></div><span>۷۲٪</span></div></td><td class="due-date">۲۵ آذر</td></tr>
+                  <tr data-search="اپلیکیشن موبایل طراحی اپ"><td><span class="project-symbol project-blue">◈</span><span class="project-name">اپلیکیشن موبایل<small>طراحی اپلیکیشن</small></span></td><td><span class="badge review">در انتظار بررسی</span></td><td><span class="avatar-stack"><i>م</i><i>ن</i><b>+۱</b></span></td><td><div class="progress-cell"><div class="mini-progress"><i class="progress-blue" style="width:88%"></i></div><span>۸۸٪</span></div></td><td class="due-date">۲۸ آذر</td></tr>
+                  <tr data-search="کمپین زمستانی دیجیتال مارکتینگ"><td><span class="project-symbol project-orange">↗</span><span class="project-name">کمپین زمستانی<small>دیجیتال مارکتینگ</small></span></td><td><span class="badge in-progress">در حال انجام</span></td><td><span class="avatar-stack"><i>ع</i><i>س</i><b>+۳</b></span></td><td><div class="progress-cell"><div class="mini-progress"><i class="progress-orange" style="width:46%"></i></div><span>۴۶٪</span></div></td><td class="due-date">۵ دی</td></tr>
+                  <tr data-search="هویت بصری برندینگ طراحی"><td><span class="project-symbol project-green">◎</span><span class="project-name">هویت بصری<small>برندینگ و طراحی</small></span></td><td><span class="badge completed">تکمیل‌شده</span></td><td><span class="avatar-stack"><i>م</i><i>ن</i><b>+۲</b></span></td><td><div class="progress-cell"><div class="mini-progress"><i class="progress-green" style="width:100%"></i></div><span>۱۰۰٪</span></div></td><td class="due-date">۱۸ آذر</td></tr>
+                </tbody>
+              </table>
+              <p class="empty-state" id="emptyState" hidden>پروژه‌ای با این عبارت پیدا نشد.</p>
+            </div>
+          </article>
+
+          <article class="panel team-panel" id="team">
+            <div class="panel-heading"><div><h2>اعضای فعال</h2><p>هم‌تیمی‌های این فضای کاری</p></div><a class="text-link" href="#team">همه <span>←</span></a></div>
+            <div class="team-list">
+              <div class="team-member"><span class="avatar team-avatar avatar-lilac">ع</span><span class="member-copy"><strong>علی محمدی</strong><small>طراح محصول</small></span><span class="online-status">آنلاین</span></div>
+              <div class="team-member"><span class="avatar team-avatar avatar-peach">س</span><span class="member-copy"><strong>سارا احمدی</strong><small>توسعه‌دهنده</small></span><span class="online-status">آنلاین</span></div>
+              <div class="team-member"><span class="avatar team-avatar avatar-mint">ن</span><span class="member-copy"><strong>نگار کریمی</strong><small>مدیر پروژه</small></span><span class="offline-status">۲ ساعت پیش</span></div>
+              <div class="team-member"><span class="avatar team-avatar avatar-sky">ا</span><span class="member-copy"><strong>امیر حسینی</strong><small>تولید محتوا</small></span><span class="online-status">آنلاین</span></div>
+            </div>
+            <button type="button" class="invite-button" id="inviteButton"><span>+</span> دعوت از عضو جدید</button>
+          </article>
+        </section>
+        <footer class="page-footer"><span>© ۱۴۰۵ نوا. ساخته‌شده برای کارهای بزرگ.</span><span><a href="#help">راهنما</a><a href="#privacy">حریم خصوصی</a></span></footer>
+        </div>
+
+        <section class="orders-page" id="ordersPage" aria-labelledby="ordersTitle" hidden>
+          <div class="orders-intro">
+            <div>
+              <p class="eyebrow"><span class="status-pulse"></span> مدیریت فروشگاه</p>
+              <h1 id="ordersTitle">سفارش‌ها</h1>
+              <p class="welcome-subtitle">فهرست سفارش‌ها را بررسی کنید و جزئیات هر سفارش را ببینید.</p>
+            </div>
+          </div>
+
+          <section class="order-stats" aria-label="خلاصه سفارش‌ها">
+            <article class="order-stat"><span>همه سفارش‌ها</span><strong>۵</strong><small>در بازهٔ اخیر</small></article>
+            <article class="order-stat"><span>در انتظار پردازش</span><strong>۲</strong><small>نیازمند پیگیری</small></article>
+            <article class="order-stat"><span>ارسال‌شده</span><strong>۱</strong><small>در مسیر مشتری</small></article>
+            <article class="order-stat"><span>تحویل‌شده</span><strong>۲</strong><small>با موفقیت تکمیل‌شده</small></article>
+          </section>
+
+          <div class="orders-layout">
+            <article class="panel orders-panel">
+              <div class="panel-heading orders-heading">
+                <div><h2>فهرست سفارش‌ها</h2><p>برای مشاهدهٔ اطلاعات، یک سفارش را انتخاب کنید.</p></div>
+                <label class="select-wrap order-filter">
+                  <select id="orderStatusFilter" aria-label="فیلتر وضعیت سفارش">
+                    <option value="all">همه وضعیت‌ها</option>
+                    <option value="pending">در انتظار پردازش</option>
+                    <option value="shipped">ارسال‌شده</option>
+                    <option value="delivered">تحویل‌شده</option>
+                    <option value="cancelled">لغوشده</option>
+                  </select>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                </label>
+              </div>
+              <div class="table-wrap orders-table-wrap">
+                <table class="orders-table">
+                  <thead><tr><th>شماره سفارش</th><th>مشتری</th><th>تاریخ</th><th>مبلغ کل</th><th>وضعیت</th><th><span class="sr-only">جزئیات</span></th></tr></thead>
+                  <tbody id="ordersTable">
+                    <tr data-order-id="1084" data-status="pending" class="selected">
+                      <td><strong class="order-number">#۱۰۸۴</strong></td><td>نیلوفر احمدی</td><td>۲۰ آذر ۱۴۰۵</td><td>۲,۴۸۰,۰۰۰ تومان</td><td><span class="badge order-badge pending">در انتظار پردازش</span></td><td><button class="order-view-button" type="button" aria-label="جزئیات سفارش ۱۰۸۴">←</button></td>
+                    </tr>
+                    <tr data-order-id="1083" data-status="shipped">
+                      <td><strong class="order-number">#۱۰۸۳</strong></td><td>آرمان کریمی</td><td>۱۹ آذر ۱۴۰۵</td><td>۱,۷۵۰,۰۰۰ تومان</td><td><span class="badge order-badge shipped">ارسال‌شده</span></td><td><button class="order-view-button" type="button" aria-label="جزئیات سفارش ۱۰۸۳">←</button></td>
+                    </tr>
+                    <tr data-order-id="1082" data-status="delivered">
+                      <td><strong class="order-number">#۱۰۸۲</strong></td><td>سارا محمدی</td><td>۱۸ آذر ۱۴۰۵</td><td>۳,۲۰۰,۰۰۰ تومان</td><td><span class="badge order-badge delivered">تحویل‌شده</span></td><td><button class="order-view-button" type="button" aria-label="جزئیات سفارش ۱۰۸۲">←</button></td>
+                    </tr>
+                    <tr data-order-id="1081" data-status="pending">
+                      <td><strong class="order-number">#۱۰۸۱</strong></td><td>پارسا رضایی</td><td>۱۷ آذر ۱۴۰۵</td><td>۹۸۰,۰۰۰ تومان</td><td><span class="badge order-badge pending">در انتظار پردازش</span></td><td><button class="order-view-button" type="button" aria-label="جزئیات سفارش ۱۰۸۱">←</button></td>
+                    </tr>
+                    <tr data-order-id="1080" data-status="delivered">
+                      <td><strong class="order-number">#۱۰۸۰</strong></td><td>هانیه موسوی</td><td>۱۶ آذر ۱۴۰۵</td><td>۴,۱۵۰,۰۰۰ تومان</td><td><span class="badge order-badge delivered">تحویل‌شده</span></td><td><button class="order-view-button" type="button" aria-label="جزئیات سفارش ۱۰۸۰">←</button></td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p class="empty-state" id="ordersEmptyState" hidden>سفارشی با این مشخصات پیدا نشد.</p>
+              </div>
+            </article>
+
+            <aside class="panel order-details" id="orderDetails" aria-live="polite" aria-labelledby="orderDetailsTitle">
+              <div class="panel-heading">
+                <div><h2 id="orderDetailsTitle">جزئیات سفارش</h2><p id="detailOrderNumber">سفارش #۱۰۸۴</p></div>
+                <span class="badge order-badge pending" id="detailOrderStatus">در انتظار پردازش</span>
+              </div>
+              <div class="detail-customer">
+                <span class="avatar order-customer-avatar" id="detailCustomerAvatar">ن</span>
+                <span class="member-copy"><strong id="detailCustomerName">نیلوفر احمدی</strong><small id="detailCustomerContact">niloufar@example.com</small></span>
+              </div>
+              <div class="detail-section">
+                <h3>اقلام سفارش</h3>
+                <ul class="order-items" id="detailOrderItems"></ul>
+              </div>
+              <div class="detail-section">
+                <h3>اطلاعات تحویل</h3>
+                <p class="detail-value" id="detailAddress">تهران، خیابان ولیعصر، کوچهٔ نسترن، پلاک ۲۴</p>
+                <p class="detail-meta"><span>روش پرداخت</span><strong id="detailPayment">پرداخت آنلاین</strong></p>
+                <p class="detail-meta"><span>تاریخ ثبت</span><strong id="detailDate">۲۰ آذر ۱۴۰۵</strong></p>
+              </div>
+              <div class="detail-total"><span>مبلغ کل</span><strong id="detailTotal">۲,۴۸۰,۰۰۰ تومان</strong></div>
+            </aside>
+          </div>
+          <footer class="page-footer"><span>© ۱۴۰۵ نوا. ساخته‌شده برای کارهای بزرگ.</span><span><a href="#help">راهنما</a><a href="#privacy">حریم خصوصی</a></span></footer>
+        </section>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

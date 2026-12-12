@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f4">
+    <title>پیشخوان | نوا</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="devices.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" aria-label="نوا، صفحه اصلی"><span class="brand-mark">ن</span><span class="brand-name">نوا<span class="brand-caption">فضای کاری شما</span></span></a>
+        <div class="workspace-switch"><span class="workspace-icon">آ</span><span><b>آژانس آبان</b><small>فضای کاری</small></span><span class="chevron">⌄</span></div>
+        <p class="nav-label">منو</p>
+        <nav class="nav-list" aria-label="منوی اصلی">
+          <a class="nav-item active" href="#overview"><span class="nav-icon">◫</span> پیشخوان</a>
+          <a class="nav-item" href="#activity"><span class="nav-icon">↗</span> گزارش‌ها <span class="nav-badge">۴</span></a>
+          <a class="nav-item" href="#transactions"><span class="nav-icon">⇄</span> تراکنش‌ها</a>
+          <a class="nav-item" href="#customers"><span class="nav-icon">♧</span> مشتریان</a>
+          <a class="nav-item" href="#projects"><span class="nav-icon">▤</span> پروژه‌ها</a>
+        </nav>
+        <p class="nav-label nav-label-spaced">مدیریت</p>
+        <nav class="nav-list" aria-label="مدیریت">
+          <a class="nav-item" href="#team"><span class="nav-icon">♙</span> اعضای تیم</a>
+          <a class="nav-item" href="#settings"><span class="nav-icon">⚙</span> تنظیمات</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <span class="help-spark">✳</span>
+            <b>به کمکی نیاز دارید؟</b>
+            <p>راهنمای نوا همیشه همراه شماست.</p>
+            <a href="#help">مشاهده راهنما <span>←</span></a>
+          </div>
+          <button class="profile" type="button"><span class="avatar avatar-me">م</span><span class="profile-info"><b>مریم رضایی</b><small>مدیر حساب</small></span><span class="more">···</span></button>
+        </div>
+      </aside>
+      <main class="main-content" id="overview">
+        <header class="topbar">
+          <button class="icon-button menu-button" id="menuToggle" aria-label="باز کردن منو">☰</button>
+          <div class="breadcrumbs"><span>صفحات</span><span class="crumb-sep">/</span><b>پیشخوان</b></div>
+          <div class="topbar-actions"><button class="icon-button theme-toggle" id="themeToggle" aria-label="تغییر به تم تاریک" title="تغییر تم"><span id="themeIcon">☾</span></button><button class="icon-button notification-button" aria-label="اعلان‌ها">♧<i></i></button><span class="topbar-divider"></span><button class="top-user"><span class="avatar avatar-top">م</span><span>مریم</span><span class="chevron">⌄</span></button></div>
+        </header>
+        <section class="page-heading">
+          <div>
+            <p class="eyebrow"><span class="live-dot"></span> دوشنبه، ۲۴ آذر ۱۴۰۵</p>
+            <h1>روز بخیر، مریم <span class="wave">✳</span></h1>
+            <p class="subtitle">اینجا خلاصه‌ای از وضعیت کسب‌وکار شماست.</p>
+          </div>
+          <div class="heading-actions"><button class="button button-secondary" id="exportButton"><span>⇩</span> خروجی گزارش</button><button class="button button-primary"><span>＋</span> گزارش جدید</button></div>
+        </section>
+        <section class="stats-grid" aria-label="آمار کلیدی">
+          <article class="stat-card">
+            <div class="stat-top"><span>درآمد کل</span><span class="stat-icon mint">↗</span></div>
+            <div class="stat-value">۱۲۸٬۴۵۰٬۰۰۰ <small>تومان</small></div>
+            <div class="stat-foot"><span class="trend positive">↑ ۱۲٫۸٪</span><span>نسبت به ماه قبل</span><svg class="sparkline green" viewBox="0 0 90 30" aria-hidden="true"><path d="M1 24 C12 20 13 22 22 17 S37 21 45 12 57 16 64 10 77 13 89 3"/></svg></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>سفارش‌های جدید</span><span class="stat-icon peach">⌑</span></div>
+            <div class="stat-value">۳۸۴ <small>سفارش</small></div>
+            <div class="stat-foot"><span class="trend positive">↑ ۸٫۲٪</span><span>نسبت به ماه قبل</span><svg class="sparkline orange" viewBox="0 0 90 30" aria-hidden="true"><path d="M1 21 C12 25 14 15 23 19 S36 10 46 15 56 7 65 12 78 3 89 6"/></svg></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>مشتریان فعال</span><span class="stat-icon lilac">♧</span></div>
+            <div class="stat-value">۲٬۸۴۰ <small>نفر</small></div>
+            <div class="stat-foot"><span class="trend positive">↑ ۴٫۶٪</span><span>نسبت به ماه قبل</span><svg class="sparkline purple" viewBox="0 0 90 30" aria-hidden="true"><path d="M1 25 C12 17 14 23 24 16 S37 20 45 12 58 16 65 8 79 11 89 3"/></svg></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>نرخ تبدیل</span><span class="stat-icon sky">◎</span></div>
+            <div class="stat-value">۶٫۸٪ <small>از بازدید</small></div>
+            <div class="stat-foot"><span class="trend negative">↓ ۰٫۴٪</span><span>نسبت به ماه قبل</span><svg class="sparkline blue" viewBox="0 0 90 30" aria-hidden="true"><path d="M1 8 C12 5 16 12 24 9 S37 15 46 12 57 19 65 14 77 24 89 20"/></svg></div>
+          </article>
+        </section>
+        <section class="content-grid" id="activity">
+          <article class="panel revenue-panel">
+            <div class="panel-heading">
+              <div>
+                <h2>گزارش درآمد</h2>
+                <p>روند درآمد کسب‌وکار شما در طول زمان</p>
+              </div>
+              <div class="chart-controls">
+                <button class="select-button">۱۴۰۵ <span>⌄</span></button>
+                <div class="segmented"><button class="period active" data-period="ماهانه">ماهانه</button><button class="period" data-period="هفتگی">هفتگی</button></div>
+              </div>
+            </div>
+            <div class="chart-legend"><span><i class="legend-dot current"></i> امسال</span><span><i class="legend-dot previous"></i> سال گذشته</span></div>
+            <div class="chart-wrap">
+              <div class="y-labels"><span>۱۶۰م</span><span>۱۲۰م</span><span>۸۰م</span><span>۴۰م</span><span>۰</span></div>
+              <div class="chart-area">
+                <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div>
+                <svg class="revenue-chart" viewBox="0 0 720 220" preserveAspectRatio="none" role="img" aria-label="نمودار درآمد سال جاری و گذشته"><defs><linearGradient id="fillCurrent" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#1d806b" stop-opacity=".19"/><stop offset="100%" stop-color="#1d806b" stop-opacity="0"/></lineargradient></defs><path class="chart-prev" d="M0 166 C40 151 52 159 82 145 S130 156 164 129 S212 138 246 120 S289 139 328 114 S369 128 410 99 S452 111 492 92 S537 109 574 79 S620 96 658 61 S692 77 720 48"/><path class="chart-fill" d="M0 186 C35 173 51 176 82 158 S129 169 164 148 S211 154 246 133 S289 151 328 127 S370 141 410 113 S452 124 492 101 S537 120 574 93 S620 109 658 79 S692 91 720 65 L720 220 L0 220 Z"/><path class="chart-current" d="M0 186 C35 173 51 176 82 158 S129 169 164 148 S211 154 246 133 S289 151 328 127 S370 141 410 113 S452 124 492 101 S537 120 574 93 S620 109 658 79 S692 91 720 65"/><circle cx="492" cy="101" r="5" class="chart-point"/></svg>
+                <div class="chart-tooltip"><b>مهر</b><span>۱۲۴٬۸۰۰٬۰۰۰ تومان</span></div>
+                <div class="x-labels"><span>فروردین</span><span>اردیبهشت</span><span>خرداد</span><span>تیر</span><span>مرداد</span><span>شهریور</span><span>مهر</span><span>آبان</span><span>آذر</span><span>دی</span><span>بهمن</span><span>اسفند</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="panel source-panel">
+            <div class="panel-heading">
+              <div>
+                <h2>منابع فروش</h2>
+                <p>کانال‌های جذب مشتری</p>
+              </div>
+              <button class="icon-button more-button" aria-label="گزینه‌های بیشتر">···</button>
+            </div>
+            <div class="donut-wrap">
+              <div class="donut">
+                <div class="donut-center"><b>۲٬۸۴۰</b><span>مشتری</span></div>
+              </div>
+            </div>
+            <div class="source-list">
+              <div><span class="source-name"><i class="source-color source-one"></i>وب‌سایت</span><b>۴۶٪</b></div>
+              <div><span class="source-name"><i class="source-color source-two"></i>شبکه‌های اجتماعی</span><b>۲۸٪</b></div>
+              <div><span class="source-name"><i class="source-color source-three"></i>معرفی دوستان</span><b>۱۷٪</b></div>
+              <div><span class="source-name"><i class="source-color source-four"></i>سایر</span><b>۹٪</b></div>
+            </div>
+          </article>
+        </section>
+        <section class="panel devices-panel" id="devices">
+          <div class="panel-heading">
+            <div>
+              <h2>دستگاه‌های کاربران</h2>
+              <p>کاربران با چه دستگاهی سایت شما را مشاهده می‌کنند</p>
+            </div>
+            <span class="device-period">۳۰ روز گذشته <span>⌄</span></span>
+          </div>
+          <div class="devices-content">
+            <div class="device-donut-wrap">
+              <div class="device-donut">
+                <div class="device-donut-center"><b>۱۸٬۴۲۰</b><span>بازدیدکننده</span></div>
+              </div>
+            </div>
+            <div class="device-breakdown">
+              <div class="device-row">
+                <span class="device-label"><i class="device-color device-mobile"></i><span class="device-symbol">▯</span><b>موبایل</b></span>
+                <span class="device-stat"><b>۶۸٪</b><small>۱۲٬۵۲۶ کاربر</small></span>
+                <div class="device-track"><i style="--device-share:68%"></i></div>
+              </div>
+              <div class="device-row">
+                <span class="device-label"><i class="device-color device-desktop"></i><span class="device-symbol">▣</span><b>دسکتاپ</b></span>
+                <span class="device-stat"><b>۲۷٪</b><small>۴٬۹۷۳ کاربر</small></span>
+                <div class="device-track"><i style="--device-share:27%"></i></div>
+              </div>
+              <div class="device-row">
+                <span class="device-label"><i class="device-color device-tablet"></i><span class="device-symbol">▤</span><b>تبلت</b></span>
+                <span class="device-stat"><b>۵٪</b><small>۹۲۱ کاربر</small></span>
+                <div class="device-track"><i style="--device-share:5%"></i></div>
+              </div>
+            </div>
+          </div>
+          <p class="device-note"><span>↗</span> بیشترین بازدیدها از طریق موبایل انجام شده است.</p>
+        </section>
+        <section class="panel transactions-panel" id="transactions">
+          <div class="panel-heading">
+            <div>
+              <h2>تراکنش‌های اخیر</h2>
+              <p>آخرین پرداخت‌ها و سفارش‌های ثبت‌شده</p>
+            </div>
+            <a class="text-link" href="#all-transactions">مشاهده همه <span>←</span></a>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>مشتری</th>
+                  <th>شناسه سفارش</th>
+                  <th>تاریخ</th>
+                  <th>مبلغ</th>
+                  <th>وضعیت</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="customer"><span class="avatar customer-a">س</span><b>سارا محمدی</b></span></td>
+                  <td class="order-id">#NV-2408</td>
+                  <td>۲۴ آذر، ۱۴۰۵</td>
+                  <td class="amount">۴٬۸۵۰٬۰۰۰ تومان</td>
+                  <td><span class="status status-paid">پرداخت شده</span></td>
+                  <td><button class="row-more" aria-label="گزینه‌های سفارش سارا">···</button></td>
+                </tr>
+                <tr>
+                  <td><span class="customer"><span class="avatar customer-b">ا</span><b>امیرحسین کریمی</b></span></td>
+                  <td class="order-id">#NV-2407</td>
+                  <td>۲۳ آذر، ۱۴۰۵</td>
+                  <td class="amount">۲٬۳۰۰٬۰۰۰ تومان</td>
+                  <td><span class="status status-pending">در انتظار</span></td>
+                  <td><button class="row-more" aria-label="گزینه‌های سفارش امیرحسین">···</button></td>
+                </tr>
+                <tr>
+                  <td><span class="customer"><span class="avatar customer-c">ن</span><b>نگار احمدی</b></span></td>
+                  <td class="order-id">#NV-2406</td>
+                  <td>۲۲ آذر، ۱۴۰۵</td>
+                  <td class="amount">۸٬۱۲۰٬۰۰۰ تومان</td>
+                  <td><span class="status status-paid">پرداخت شده</span></td>
+                  <td><button class="row-more" aria-label="گزینه‌های سفارش نگار">···</button></td>
+                </tr>
+                <tr>
+                  <td><span class="customer"><span class="avatar customer-d">ع</span><b>علی رضایی</b></span></td>
+                  <td class="order-id">#NV-2405</td>
+                  <td>۲۱ آذر، ۱۴۰۵</td>
+                  <td class="amount">۱٬۷۵۰٬۰۰۰ تومان</td>
+                  <td><span class="status status-cancel">لغو شده</span></td>
+                  <td><button class="row-more" aria-label="گزینه‌های سفارش علی">···</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <footer class="footer"><span>© ۱۴۰۵ نوا. همه حقوق محفوظ است.</span><span>ساخته‌شده با دقت <span class="footer-heart">♥</span></span></footer>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
